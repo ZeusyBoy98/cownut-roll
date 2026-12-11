@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://c42jmwar33an8"]
+
+[ext_resource type="PackedScene" uid="uid://d1polpxm2ogm1" path="res://scenes/nut.tscn" id="1_2q6dc"]
+[ext_resource type="Script" uid="uid://de0qs8xpqr4dt" path="res://scripts/terrain.gd" id="3_w8frs"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1t6dd"]
+rough = true
+
+[sub_resource type="Curve2D" id="Curve2D_w7c3h"]
+_data = {
+"points": PackedVector2Array(262.58655, -208.73718, -262.58655, 208.73718, 6649.357, 2370.816, 467.31506, 102.14798, -467.31506, -102.14798, 4739.742, 3023.5342, 110.16676, -29.237768, -110.16676, 29.237768, 3270.9385, 525.0108, 135.95047, 67.83162, -135.95047, -67.83162, 2626.779, 991.2382, 212.78575, -21.441017, -212.78575, 21.441017, 2328.95, 713.57, 491.34717, 49.690617, -491.34717, -49.690617, 1374.95, 954.57, 87.98633, 0.15086603, -87.98633, -0.15086603, 35.950012, -34.429993, 0, 0, 0, 0, -421.05, -38.429993, 0, 0, 0, 0, -440.93146, 3383.8774, 0, 0, 0, 0, 6649.357, 3383.6206)
+}
+point_count = 10
+
+[node name="root" type="Node2D" unique_id=1554296210]
+
+[node name="RigidBody2D" parent="." unique_id=213392324 instance=ExtResource("1_2q6dc")]
+
+[node name="Camera2D" type="Camera2D" parent="RigidBody2D" unique_id=131966246]
+
+[node name="Terrain" type="StaticBody2D" parent="." unique_id=1754255654]
+position = Vector2(269.05, 193.43)
+physics_material_override = SubResource("PhysicsMaterial_1t6dd")
+script = ExtResource("3_w8frs")
+
+[node name="Line2D" type="Line2D" parent="Terrain" unique_id=656773806]
+default_color = Color(4.271604e-06, 0.5084169, 1.92523e-07, 1)
+
+[node name="Path2D" type="Path2D" parent="Terrain" unique_id=230268796]
+position = Vector2(-1.0499916, -16.429985)
+scale = Vector2(1.0059619, 1.0080917)
+curve = SubResource("Curve2D_w7c3h")
+
+[node name="Polygon2D" type="Polygon2D" parent="Terrain" unique_id=824274383]
+color = Color(0.14577854, 0.027604599, 0.0029381597, 1)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Terrain" unique_id=55203475]
+build_mode = 1
