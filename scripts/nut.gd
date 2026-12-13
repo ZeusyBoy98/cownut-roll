@@ -27,8 +27,8 @@ func _physics_process(delta: float) -> void:
 	
 	if dir != 0:
 		apply_torque(dir * 80000 * currentScale)
-		if not grounded:
-			apply_central_impulse((Vector2.LEFT if dir < 0 else Vector2.RIGHT) * 10)
+		if not grounded and not _wall(dir):
+			apply_central_force(Vector2(dir * 500, 0))
 	
 	if size != 0:
 		currentScale = clamp(currentScale + size * delta, 0.5, 3.0)
@@ -51,5 +51,12 @@ func _touching_ground() -> bool:
 	var state = PhysicsServer2D.body_get_direct_state(get_rid())
 	for i in state.get_contact_count():
 		if state.get_contact_local_normal(i).y < -0.5:
+			return true
+	return false
+
+func _wall(dir: float) -> bool:
+	var state = PhysicsServer2D.body_get_direct_state(get_rid())
+	for i in state.get_contact_count():
+		if state.get_contact_local_normal(i).x * dir < -0.5:
 			return true
 	return false

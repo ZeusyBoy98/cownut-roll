@@ -7,7 +7,7 @@
 size = Vector2(256, 256)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_elckd"]
-size = Vector2(20, 715)
+size = Vector2(20, 4096)
 
 [node name="Carrot" type="Area2D" unique_id=1781023108]
 script = ExtResource("2_mb1r7")

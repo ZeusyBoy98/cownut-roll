@@ -9,7 +9,7 @@ absorbent = true
 size = Vector2(64, 128)
 
 [node name="Block" type="RigidBody2D" unique_id=1674181608]
-mass = 0.5
+mass = 0.25
 physics_material_override = SubResource("PhysicsMaterial_mx8sn")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=487069598]
