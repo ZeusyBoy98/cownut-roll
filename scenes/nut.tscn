@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d1polpxm2ogm1"]
 
 [ext_resource type="Script" uid="uid://wgy1obew8qe7" path="res://scripts/nut.gd" id="1_1t6dd"]
-[ext_resource type="Texture2D" uid="uid://cjw3sgxrev3dl" path="res://icon.svg" id="1_e8gc1"]
+[ext_resource type="Texture2D" uid="uid://l5xacl1khn6e" path="res://assets/nut.svg" id="2_1t6dd"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_o5vf0"]
 absorbent = true
@@ -11,13 +11,13 @@ radius = 64.0
 
 [node name="RigidBody2D" type="RigidBody2D" unique_id=213392324]
 physics_material_override = SubResource("PhysicsMaterial_o5vf0")
+angular_damp_mode = 1
+angular_damp = 0.5
 script = ExtResource("1_1t6dd")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=661329989]
-texture = ExtResource("1_e8gc1")
+scale = Vector2(0.25, 0.25)
+texture = ExtResource("2_1t6dd")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1150953986]
 shape = SubResource("CircleShape2D_yqy0h")
-
-[node name="RayCast2D" type="RayCast2D" parent="." unique_id=1345462182]
-target_position = Vector2(0, 72)
