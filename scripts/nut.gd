@@ -27,6 +27,8 @@ func _physics_process(delta: float) -> void:
 	
 	if dir != 0:
 		apply_torque(dir * 80000 * currentScale)
+		if not grounded:
+			apply_central_impulse((Vector2.LEFT if dir < 0 else Vector2.RIGHT) * 10)
 	
 	if size != 0:
 		currentScale = clamp(currentScale + size * delta, 0.5, 3.0)

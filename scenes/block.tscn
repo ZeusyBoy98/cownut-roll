@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cwqxy0aurxass"]
+
+[ext_resource type="Texture2D" uid="uid://dd7xn0kyegkh5" path="res://assets/block.svg" id="1_8r6n6"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_mx8sn"]
+absorbent = true
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3gtdk"]
+size = Vector2(64, 128)
+
+[node name="Block" type="RigidBody2D" unique_id=1674181608]
+mass = 0.5
+physics_material_override = SubResource("PhysicsMaterial_mx8sn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=487069598]
+shape = SubResource("RectangleShape2D_3gtdk")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=427210033]
+texture = ExtResource("1_8r6n6")

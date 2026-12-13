@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://n7r1ff5ljc8h"]
+
+[ext_resource type="Texture2D" uid="uid://p0x3ex73w6ql" path="res://assets/carrot.svg" id="1_elckd"]
+[ext_resource type="Script" uid="uid://ditx05lxxdemk" path="res://scripts/carrot.gd" id="2_mb1r7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x0dx6"]
+size = Vector2(256, 256)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_elckd"]
+size = Vector2(20, 715)
+
+[node name="Carrot" type="Area2D" unique_id=1781023108]
+script = ExtResource("2_mb1r7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1918691171]
+texture = ExtResource("1_elckd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=359161019]
+position = Vector2(0, 256)
+shape = SubResource("RectangleShape2D_x0dx6")
+
+[node name="Barrier" type="StaticBody2D" parent="." unique_id=617601094]
+position = Vector2(138, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Barrier" unique_id=315748156]
+shape = SubResource("RectangleShape2D_elckd")

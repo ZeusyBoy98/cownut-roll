@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="512" viewBox="0 0 256 512">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <polygon points="128,512.652 171.301,173 84.699,173" fill="#fb9c3b"/>
+    <line x1="128" y1="148.965" x2="128" y2="32.019" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="119.569" y1="153.01" x2="98.523" y2="37.666" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="133.285" y1="151.476" x2="154.359" y2="33.656" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="113.364" y1="159.34" x2="70.062" y2="41.52" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="141.884" y1="153.01" x2="184.017" y2="41.52" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="114.743" y1="153.01" x2="84.699" y2="41.52" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="124.29" y1="151.476" x2="113.364" y2="30.184" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="136.055" y1="153.01" x2="171.301" y2="35.19" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <line x1="130.939" y1="151.476" x2="139.576" y2="33.656" fill="none" stroke="#39b54a" stroke-width="6" stroke-miterlimit="10"/>
+    <ellipse cx="128" cy="172.764" rx="43.301" ry="23.799" fill="#fb9c3b"/>
+  </g>
+</svg>
