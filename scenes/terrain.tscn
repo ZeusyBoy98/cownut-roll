@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c604f6yejt10k"]
+
+[ext_resource type="Script" uid="uid://de0qs8xpqr4dt" path="res://scripts/terrain.gd" id="1_b0j75"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_1t6dd"]
+friction = 5.0
+rough = true
+
+[node name="Terrain" type="StaticBody2D" unique_id=906510472]
+physics_material_override = SubResource("PhysicsMaterial_1t6dd")
+script = ExtResource("1_b0j75")
+
+[node name="Line2D" type="Line2D" parent="." unique_id=195301854]
+width = 30.0
+default_color = Color(4.271604e-06, 0.5084169, 1.92523e-07, 1)
+
+[node name="Path2D" type="Path2D" parent="." unique_id=1390431080]
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1432980141]
+color = Color(0.21295935, 0.05373303, 0.007885417, 1)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=730350854]
