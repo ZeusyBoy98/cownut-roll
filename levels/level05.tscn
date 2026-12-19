@@ -5,14 +5,24 @@
 [sub_resource type="Curve2D" id="Curve2D_sa3gu"]
 bake_interval = 20.0
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -480, 0, -144.20131, 1.9099512, 144.20131, -1.9099512, 0, 0, -170.30267, 48.38985, 170.30267, -48.38985, 545, 1594, 0, 0, 0, 0, 823, 1714, 0, 0, 0, 0, 1876, 1719, 0, 0, 0, 0, 1865, 1453, 0, 0, 0, 0, 1452, 1443, 0, 0, 0, 0, 1454, 1633, 256, 0, -256, 0, 878, 1633, -299.2945, 87.385155, 299.2945, -87.385155, 3021.2805, -19.41809, 0, 0, 0, 0, 3509, 11)
+"points": PackedVector2Array(0, 0, 0, 0, -480, 0, -144.20131, 1.9099512, 144.20131, -1.9099512, 0, 0, -170.30267, 48.38985, 170.30267, -48.38985, 545, 1594, 0, 0, 0, 0, 823, 1714, 0, 0, 0, 0, 1779, 1722, 0, 0, 0, 0, 11673, 1939, 0, 0, 0, 0, 11673, 2201, 0, 0, 0, 0, 12164, 2212, 0, 0, 0, 0, 12167, 1438, 0, 0, 0, 0, 2189, 1473, 0, 0, 0, 0, 1998, 1624, 0, 0, 0, 0, 1631, 1629, 256, 0, -256, 0, 878, 1633, -299.2945, 87.385155, 299.2945, -87.385155, 3021.2805, -19.41809, 0, 0, 0, 0, 12370, -1204)
 }
-point_count = 11
+point_count = 15
 
 [node name="root" unique_id=1554296210 instance=ExtResource("1_2bv6r")]
 
+[node name="Line2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="0" unique_id=195301854]
+visible = false
+
 [node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
+position = Vector2(7, -56)
 curve = SubResource("Curve2D_sa3gu")
+
+[node name="Polygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="2" unique_id=1432980141]
+visible = false
+
+[node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
+visible = false
 
 [node name="Label" parent="." index="11" unique_id=1522990720]
 text = "Level 5: Under there"
