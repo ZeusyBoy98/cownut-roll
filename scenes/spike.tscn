@@ -4,13 +4,13 @@
 [ext_resource type="Texture2D" uid="uid://cjw3sgxrev3dl" path="res://icon.svg" id="1_ljd5v"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7a7y0"]
-size = Vector2(32, 32)
+size = Vector2(64, 64)
 
 [node name="Spike" type="Area2D" unique_id=152771986]
 script = ExtResource("1_7a7y0")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1419835740]
-scale = Vector2(0.25, 0.25)
+scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_ljd5v")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=52918378]
