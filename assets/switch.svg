@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <line x1="64" y1="128" x2="16.468" y2="17.606" fill="none" stroke="#000000" stroke-width="8" stroke-miterlimit="10"/>
+    <ellipse cx="64" cy="128" rx="64" ry="50" fill="#545454"/>
+    <ellipse cx="64" cy="136.218" rx="61.592" ry="53.273" fill="#878787"/>
+    <circle cx="16.468" cy="17.606" r="8" fill="#ed1c24"/>
+  </g>
+</svg>

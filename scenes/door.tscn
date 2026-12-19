@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cygqg3q1nqirt"]
+
+[ext_resource type="Script" uid="uid://cqdrnpdt5hi1e" path="res://scripts/door.gd" id="1_hpvv5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5f452"]
+size = Vector2(32, 256)
+
+[node name="Door" type="AnimatableBody2D" unique_id=1996749508]
+script = ExtResource("1_hpvv5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2019427183]
+position = Vector2(0, 128)
+shape = SubResource("RectangleShape2D_5f452")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1291698951]
+color = Color(0.3254902, 0.34901962, 0.2784314, 1)
+polygon = PackedVector2Array(16, 256, 16, 0, -16, 0, -16, 256)
+
+[node name="Polygon2D2" type="Polygon2D" parent="." unique_id=1553195856]
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(16, 0, 0, 16, -16, 0, 0, -16)

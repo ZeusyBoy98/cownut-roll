@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://dmxoki30j07hd"]
+
+[ext_resource type="Texture2D" uid="uid://cs1l6ndrmdg5u" path="res://assets/switch.svg" id="1_1i7pn"]
+[ext_resource type="Script" uid="uid://cusg0g06laa36" path="res://scripts/switch.gd" id="1_e08h5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e08h5"]
+size = Vector2(127.5, 119)
+
+[node name="Switch" type="Area2D" unique_id=1597927509]
+script = ExtResource("1_e08h5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=217953028]
+position = Vector2(0.25, 4.5)
+shape = SubResource("RectangleShape2D_e08h5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1755397833]
+texture = ExtResource("1_1i7pn")

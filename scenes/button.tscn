@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cjae0oqefwt6l"]
+
+[ext_resource type="Script" uid="uid://1iwt73pelh84" path="res://scripts/button.gd" id="1_rhj8v"]
+[ext_resource type="Texture2D" uid="uid://cc5wgltsikj0i" path="res://assets/button.svg" id="2_rhj8v"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e08h5"]
+size = Vector2(127.5, 57)
+
+[node name="Button" type="Area2D" unique_id=1597927509]
+script = ExtResource("1_rhj8v")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=217953028]
+position = Vector2(0.25, 35.5)
+shape = SubResource("RectangleShape2D_e08h5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1755397833]
+texture = ExtResource("2_rhj8v")

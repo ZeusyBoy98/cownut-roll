@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://dfibjsgfhxov8"]
+
+[ext_resource type="PackedScene" uid="uid://c42jmwar33an8" path="res://scenes/level.tscn" id="1_0xt7v"]
+[ext_resource type="PackedScene" uid="uid://cc3ina3bhtfsr" path="res://scenes/plank.tscn" id="2_5p8fp"]
+
+[sub_resource type="Curve2D" id="Curve2D_5p8fp"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -480, 0, -128, 0, 128, 0, 0, 0, -155.295, 0, 155.295, 0, 851, 1080, 0, 0, 0, 0, 2432, 1080)
+}
+point_count = 4
+
+[node name="root" unique_id=1554296210 instance=ExtResource("1_0xt7v")]
+
+[node name="Plank" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="0" unique_id=752534717 instance=ExtResource("2_5p8fp")]
+position = Vector2(1500, -1047)
+scale = Vector2(1, 16)
+
+[node name="Plank2" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="1" unique_id=1224860206 instance=ExtResource("2_5p8fp")]
+position = Vector2(2112, 696)
+scale = Vector2(1, 3)
+
+[node name="Line2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="0" unique_id=195301854]
+visible = false
+
+[node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
+curve = SubResource("Curve2D_5p8fp")
+
+[node name="Polygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="2" unique_id=1432980141]
+visible = false
+
+[node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
+visible = false
+
+[node name="Label" parent="." index="10" unique_id=1522990720]
+text = "Level 3: Size matters"
+
+[editable path="Terrain"]
