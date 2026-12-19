@@ -265,37 +265,37 @@ position = Vector2(6656, -32)
 position = Vector2(6720, -32)
 
 [node name="Spike70" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="69" unique_id=720312724 instance=ExtResource("2_s3ojp")]
-position = Vector2(8092, -32)
+position = Vector2(6784, -32)
 
 [node name="Spike71" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="70" unique_id=1036049102 instance=ExtResource("2_s3ojp")]
-position = Vector2(8156, -32)
+position = Vector2(6848, -32)
 
 [node name="Spike72" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="71" unique_id=513527355 instance=ExtResource("2_s3ojp")]
-position = Vector2(8220, -32)
+position = Vector2(6912, -32)
 
 [node name="Spike73" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="72" unique_id=935975530 instance=ExtResource("2_s3ojp")]
-position = Vector2(8284, -32)
+position = Vector2(6976, -32)
 
 [node name="Spike74" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="73" unique_id=17359158 instance=ExtResource("2_s3ojp")]
-position = Vector2(8348, -32)
+position = Vector2(7040, -32)
 
 [node name="Spike75" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="74" unique_id=987468785 instance=ExtResource("2_s3ojp")]
-position = Vector2(8412, -32)
+position = Vector2(7104, -32)
 
 [node name="Spike76" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="75" unique_id=1183343953 instance=ExtResource("2_s3ojp")]
-position = Vector2(8476, -32)
+position = Vector2(7168, -32)
 
 [node name="Spike77" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="76" unique_id=391221198 instance=ExtResource("2_s3ojp")]
-position = Vector2(8540, -32)
+position = Vector2(7232, -32)
 
 [node name="Spike78" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="77" unique_id=1935915330 instance=ExtResource("2_s3ojp")]
-position = Vector2(8604, -32)
+position = Vector2(7296, -32)
 
 [node name="Spike79" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="78" unique_id=1442943963 instance=ExtResource("2_s3ojp")]
-position = Vector2(8668, -32)
+position = Vector2(7360, -32)
 
 [node name="Spike80" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="79" unique_id=2043454475 instance=ExtResource("2_s3ojp")]
-position = Vector2(8732, -32)
+position = Vector2(7424, -32)
 
 [node name="Spike81" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="80" unique_id=1077612015 instance=ExtResource("2_s3ojp")]
 position = Vector2(8796, -32)

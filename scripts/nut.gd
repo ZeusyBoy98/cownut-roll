@@ -6,6 +6,8 @@ extends RigidBody2D
 @onready var radius = collider.shape.radius
 @onready var spriteScale = sprite.scale
 
+@export var jumpHeights = 1.5
+
 var currentScale = 1.0
 var smashCooldown = false
 
@@ -37,7 +39,9 @@ func _physics_process(delta: float) -> void:
 		collider.shape.radius = radius * currentScale
 	
 	if Input.is_action_just_pressed("ui_accept") and grounded:
-		apply_central_impulse(Vector2.UP * 1000)
+		var gravity = ProjectSettings.get_setting("physics/2d/default_gravity") * gravity_scale
+		var height = jumpHeights * (radius * 2) * currentScale
+		apply_central_impulse(Vector2.UP * mass * sqrt(2 * gravity * height))
 		groundTimer = 0
 	
 	if Input.is_action_just_pressed("down") and not grounded and not smashCooldown:
