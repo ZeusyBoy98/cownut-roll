@@ -1,0 +1,613 @@
+[gd_scene format=3 uid="uid://dblv0kxmt7j6g"]
+
+[ext_resource type="PackedScene" uid="uid://c42jmwar33an8" path="res://scenes/level.tscn" id="1_i7b4l"]
+[ext_resource type="PackedScene" uid="uid://bgg74fyr8i2aq" path="res://scenes/spike.tscn" id="2_b5umm"]
+[ext_resource type="PackedScene" uid="uid://cwutsxtjpy7ka" path="res://scenes/jumper.tscn" id="3_ixs1f"]
+
+[sub_resource type="Curve2D" id="Curve2D_ixs1f"]
+bake_interval = 20.0
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -480, 0, 0, 0, 0, 0, 11682, 0)
+}
+point_count = 2
+
+[node name="root" unique_id=1554296210 instance=ExtResource("1_i7b4l")]
+
+[node name="Spike" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="0" unique_id=152771986 instance=ExtResource("2_b5umm")]
+position = Vector2(-438, -32)
+
+[node name="Spike2" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="1" unique_id=230080253 instance=ExtResource("2_b5umm")]
+position = Vector2(-374, -32)
+
+[node name="Spike3" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="2" unique_id=1773213903 instance=ExtResource("2_b5umm")]
+position = Vector2(-310, -32)
+
+[node name="Spike4" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="3" unique_id=722136249 instance=ExtResource("2_b5umm")]
+position = Vector2(-246, -32)
+
+[node name="Spike5" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="4" unique_id=1944482535 instance=ExtResource("2_b5umm")]
+position = Vector2(-182, -32)
+
+[node name="Spike6" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="5" unique_id=1322494345 instance=ExtResource("2_b5umm")]
+position = Vector2(-118, -32)
+
+[node name="Spike7" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="6" unique_id=293408832 instance=ExtResource("2_b5umm")]
+position = Vector2(-54, -32)
+
+[node name="Spike8" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="7" unique_id=1475698896 instance=ExtResource("2_b5umm")]
+position = Vector2(10, -32)
+
+[node name="Spike9" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="8" unique_id=299858492 instance=ExtResource("2_b5umm")]
+position = Vector2(74, -32)
+
+[node name="Spike10" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="9" unique_id=508727937 instance=ExtResource("2_b5umm")]
+position = Vector2(138, -32)
+
+[node name="Spike11" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="10" unique_id=2027845958 instance=ExtResource("2_b5umm")]
+position = Vector2(202, -32)
+
+[node name="Spike12" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="11" unique_id=1041172605 instance=ExtResource("2_b5umm")]
+position = Vector2(266, -32)
+
+[node name="Spike13" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="12" unique_id=1799238999 instance=ExtResource("2_b5umm")]
+position = Vector2(330, -32)
+
+[node name="Spike14" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="13" unique_id=480045947 instance=ExtResource("2_b5umm")]
+position = Vector2(394, -32)
+
+[node name="Spike15" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="14" unique_id=259304346 instance=ExtResource("2_b5umm")]
+position = Vector2(458, -32)
+
+[node name="Spike16" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="15" unique_id=1532328109 instance=ExtResource("2_b5umm")]
+position = Vector2(522, -32)
+
+[node name="Spike17" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="16" unique_id=708062480 instance=ExtResource("2_b5umm")]
+position = Vector2(586, -32)
+
+[node name="Spike18" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="17" unique_id=1488406416 instance=ExtResource("2_b5umm")]
+position = Vector2(650, -32)
+
+[node name="Spike19" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="18" unique_id=729525971 instance=ExtResource("2_b5umm")]
+position = Vector2(714, -32)
+
+[node name="Spike20" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="19" unique_id=1157316025 instance=ExtResource("2_b5umm")]
+position = Vector2(778, -32)
+
+[node name="Spike21" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="20" unique_id=103415844 instance=ExtResource("2_b5umm")]
+position = Vector2(842, -32)
+
+[node name="Spike22" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="21" unique_id=551024076 instance=ExtResource("2_b5umm")]
+position = Vector2(906, -32)
+
+[node name="Spike23" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="22" unique_id=2034717530 instance=ExtResource("2_b5umm")]
+position = Vector2(970, -32)
+
+[node name="Spike24" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="23" unique_id=442185810 instance=ExtResource("2_b5umm")]
+position = Vector2(1034, -32)
+
+[node name="Spike25" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="24" unique_id=450837727 instance=ExtResource("2_b5umm")]
+position = Vector2(1098, -32)
+
+[node name="Spike26" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="25" unique_id=1353486167 instance=ExtResource("2_b5umm")]
+position = Vector2(1162, -32)
+
+[node name="Spike27" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="26" unique_id=1725791874 instance=ExtResource("2_b5umm")]
+position = Vector2(1226, -32)
+
+[node name="Spike28" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="27" unique_id=1602773017 instance=ExtResource("2_b5umm")]
+position = Vector2(1290, -32)
+
+[node name="Spike29" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="28" unique_id=2003763177 instance=ExtResource("2_b5umm")]
+position = Vector2(1354, -32)
+
+[node name="Spike30" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="29" unique_id=1299556306 instance=ExtResource("2_b5umm")]
+position = Vector2(1418, -32)
+
+[node name="Spike31" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="30" unique_id=2080405311 instance=ExtResource("2_b5umm")]
+position = Vector2(1482, -32)
+
+[node name="Spike32" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="31" unique_id=1935816230 instance=ExtResource("2_b5umm")]
+position = Vector2(1546, -32)
+
+[node name="Spike33" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="32" unique_id=2098821743 instance=ExtResource("2_b5umm")]
+position = Vector2(1610, -32)
+
+[node name="Spike34" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="33" unique_id=341911206 instance=ExtResource("2_b5umm")]
+position = Vector2(1674, -32)
+
+[node name="Spike35" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="34" unique_id=2115596738 instance=ExtResource("2_b5umm")]
+position = Vector2(1738, -32)
+
+[node name="Spike36" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="35" unique_id=744773883 instance=ExtResource("2_b5umm")]
+position = Vector2(1802, -32)
+
+[node name="Spike37" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="36" unique_id=129578947 instance=ExtResource("2_b5umm")]
+position = Vector2(1866, -32)
+
+[node name="Spike38" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="37" unique_id=1695455000 instance=ExtResource("2_b5umm")]
+position = Vector2(1930, -32)
+
+[node name="Spike39" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="38" unique_id=1683374994 instance=ExtResource("2_b5umm")]
+position = Vector2(1994, -32)
+
+[node name="Spike40" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="39" unique_id=1126305921 instance=ExtResource("2_b5umm")]
+position = Vector2(2058, -32)
+
+[node name="Spike41" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="40" unique_id=807998021 instance=ExtResource("2_b5umm")]
+position = Vector2(2122, -32)
+
+[node name="Spike42" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="41" unique_id=1697210781 instance=ExtResource("2_b5umm")]
+position = Vector2(2186, -32)
+
+[node name="Spike43" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="42" unique_id=268476262 instance=ExtResource("2_b5umm")]
+position = Vector2(2250, -32)
+
+[node name="Spike44" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="43" unique_id=1400548675 instance=ExtResource("2_b5umm")]
+position = Vector2(2314, -32)
+
+[node name="Spike45" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="44" unique_id=1925124979 instance=ExtResource("2_b5umm")]
+position = Vector2(2378, -32)
+
+[node name="Spike46" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="45" unique_id=768623050 instance=ExtResource("2_b5umm")]
+position = Vector2(2442, -32)
+
+[node name="Spike47" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="46" unique_id=1495966451 instance=ExtResource("2_b5umm")]
+position = Vector2(2506, -32)
+
+[node name="Spike48" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="47" unique_id=2020085428 instance=ExtResource("2_b5umm")]
+position = Vector2(2570, -32)
+
+[node name="Spike49" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="48" unique_id=87025186 instance=ExtResource("2_b5umm")]
+position = Vector2(2634, -32)
+
+[node name="Spike50" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="49" unique_id=83865059 instance=ExtResource("2_b5umm")]
+position = Vector2(2698, -32)
+
+[node name="Spike51" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="50" unique_id=1279822152 instance=ExtResource("2_b5umm")]
+position = Vector2(2762, -32)
+
+[node name="Spike52" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="51" unique_id=296578111 instance=ExtResource("2_b5umm")]
+position = Vector2(2826, -32)
+
+[node name="Spike53" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="52" unique_id=744416605 instance=ExtResource("2_b5umm")]
+position = Vector2(2890, -32)
+
+[node name="Spike54" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="53" unique_id=1302471879 instance=ExtResource("2_b5umm")]
+position = Vector2(2954, -32)
+
+[node name="Spike55" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="54" unique_id=1728316080 instance=ExtResource("2_b5umm")]
+position = Vector2(3018, -32)
+
+[node name="Spike56" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="55" unique_id=262453830 instance=ExtResource("2_b5umm")]
+position = Vector2(3082, -32)
+
+[node name="Spike57" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="56" unique_id=1280200182 instance=ExtResource("2_b5umm")]
+position = Vector2(3146, -32)
+
+[node name="Spike58" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="57" unique_id=863344794 instance=ExtResource("2_b5umm")]
+position = Vector2(3210, -32)
+
+[node name="Spike59" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="58" unique_id=245720549 instance=ExtResource("2_b5umm")]
+position = Vector2(3274, -32)
+
+[node name="Spike60" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="59" unique_id=1195577320 instance=ExtResource("2_b5umm")]
+position = Vector2(3338, -32)
+
+[node name="Spike61" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="60" unique_id=292333778 instance=ExtResource("2_b5umm")]
+position = Vector2(3402, -32)
+
+[node name="Spike62" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="61" unique_id=462965933 instance=ExtResource("2_b5umm")]
+position = Vector2(3466, -32)
+
+[node name="Spike63" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="62" unique_id=382476306 instance=ExtResource("2_b5umm")]
+position = Vector2(3530, -32)
+
+[node name="Spike64" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="63" unique_id=2119010467 instance=ExtResource("2_b5umm")]
+position = Vector2(3594, -32)
+
+[node name="Spike65" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="64" unique_id=240847278 instance=ExtResource("2_b5umm")]
+position = Vector2(3658, -32)
+
+[node name="Spike66" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="65" unique_id=1660196687 instance=ExtResource("2_b5umm")]
+position = Vector2(3722, -32)
+
+[node name="Spike67" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="66" unique_id=1807041233 instance=ExtResource("2_b5umm")]
+position = Vector2(3786, -32)
+
+[node name="Spike68" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="67" unique_id=1099302710 instance=ExtResource("2_b5umm")]
+position = Vector2(3850, -32)
+
+[node name="Spike69" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="68" unique_id=1380974569 instance=ExtResource("2_b5umm")]
+position = Vector2(3914, -32)
+
+[node name="Spike70" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="69" unique_id=1079281409 instance=ExtResource("2_b5umm")]
+position = Vector2(3978, -32)
+
+[node name="Spike71" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="70" unique_id=1925062321 instance=ExtResource("2_b5umm")]
+position = Vector2(4042, -32)
+
+[node name="Spike72" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="71" unique_id=724007237 instance=ExtResource("2_b5umm")]
+position = Vector2(4106, -32)
+
+[node name="Spike73" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="72" unique_id=622688059 instance=ExtResource("2_b5umm")]
+position = Vector2(4170, -32)
+
+[node name="Spike74" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="73" unique_id=1957407526 instance=ExtResource("2_b5umm")]
+position = Vector2(4234, -32)
+
+[node name="Spike75" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="74" unique_id=2002791617 instance=ExtResource("2_b5umm")]
+position = Vector2(4298, -32)
+
+[node name="Spike76" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="75" unique_id=1874428419 instance=ExtResource("2_b5umm")]
+position = Vector2(4362, -32)
+
+[node name="Spike77" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="76" unique_id=1909297994 instance=ExtResource("2_b5umm")]
+position = Vector2(4426, -32)
+
+[node name="Spike78" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="77" unique_id=1000716923 instance=ExtResource("2_b5umm")]
+position = Vector2(4490, -32)
+
+[node name="Spike79" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="78" unique_id=1526117986 instance=ExtResource("2_b5umm")]
+position = Vector2(4554, -32)
+
+[node name="Spike80" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="79" unique_id=2088120558 instance=ExtResource("2_b5umm")]
+position = Vector2(4618, -32)
+
+[node name="Spike81" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="80" unique_id=1254768972 instance=ExtResource("2_b5umm")]
+position = Vector2(4682, -32)
+
+[node name="Spike82" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="81" unique_id=2004682392 instance=ExtResource("2_b5umm")]
+position = Vector2(4746, -32)
+
+[node name="Spike83" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="82" unique_id=1299587732 instance=ExtResource("2_b5umm")]
+position = Vector2(4810, -32)
+
+[node name="Spike84" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="83" unique_id=1855456512 instance=ExtResource("2_b5umm")]
+position = Vector2(4874, -32)
+
+[node name="Spike85" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="84" unique_id=615401072 instance=ExtResource("2_b5umm")]
+position = Vector2(4938, -32)
+
+[node name="Spike86" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="85" unique_id=685851942 instance=ExtResource("2_b5umm")]
+position = Vector2(5002, -32)
+
+[node name="Spike87" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="86" unique_id=1539773570 instance=ExtResource("2_b5umm")]
+position = Vector2(5066, -32)
+
+[node name="Spike88" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="87" unique_id=165998880 instance=ExtResource("2_b5umm")]
+position = Vector2(5130, -32)
+
+[node name="Spike89" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="88" unique_id=1529999627 instance=ExtResource("2_b5umm")]
+position = Vector2(5194, -32)
+
+[node name="Spike90" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="89" unique_id=2092570475 instance=ExtResource("2_b5umm")]
+position = Vector2(5258, -32)
+
+[node name="Spike91" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="90" unique_id=951345467 instance=ExtResource("2_b5umm")]
+position = Vector2(5322, -32)
+
+[node name="Spike92" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="91" unique_id=1440586185 instance=ExtResource("2_b5umm")]
+position = Vector2(5386, -32)
+
+[node name="Spike93" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="92" unique_id=1171006497 instance=ExtResource("2_b5umm")]
+position = Vector2(5450, -32)
+
+[node name="Spike94" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="93" unique_id=1871162505 instance=ExtResource("2_b5umm")]
+position = Vector2(5514, -32)
+
+[node name="Spike95" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="94" unique_id=211359876 instance=ExtResource("2_b5umm")]
+position = Vector2(5578, -32)
+
+[node name="Spike96" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="95" unique_id=180201685 instance=ExtResource("2_b5umm")]
+position = Vector2(5642, -32)
+
+[node name="Spike97" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="96" unique_id=1726488225 instance=ExtResource("2_b5umm")]
+position = Vector2(5706, -32)
+
+[node name="Spike98" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="97" unique_id=226746238 instance=ExtResource("2_b5umm")]
+position = Vector2(5770, -32)
+
+[node name="Spike99" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="98" unique_id=1763328 instance=ExtResource("2_b5umm")]
+position = Vector2(5834, -32)
+
+[node name="Spike100" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="99" unique_id=1032960917 instance=ExtResource("2_b5umm")]
+position = Vector2(5898, -32)
+
+[node name="Spike101" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="100" unique_id=1374049608 instance=ExtResource("2_b5umm")]
+position = Vector2(5962, -32)
+
+[node name="Spike102" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="101" unique_id=602596893 instance=ExtResource("2_b5umm")]
+position = Vector2(6026, -32)
+
+[node name="Spike103" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="102" unique_id=1416148600 instance=ExtResource("2_b5umm")]
+position = Vector2(6090, -32)
+
+[node name="Spike104" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="103" unique_id=2087438500 instance=ExtResource("2_b5umm")]
+position = Vector2(6154, -32)
+
+[node name="Spike105" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="104" unique_id=1018422362 instance=ExtResource("2_b5umm")]
+position = Vector2(6218, -32)
+
+[node name="Spike106" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="105" unique_id=1368200045 instance=ExtResource("2_b5umm")]
+position = Vector2(6282, -32)
+
+[node name="Spike107" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="106" unique_id=1776408701 instance=ExtResource("2_b5umm")]
+position = Vector2(6346, -32)
+
+[node name="Spike108" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="107" unique_id=744026798 instance=ExtResource("2_b5umm")]
+position = Vector2(6410, -32)
+
+[node name="Spike109" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="108" unique_id=1324985514 instance=ExtResource("2_b5umm")]
+position = Vector2(6474, -32)
+
+[node name="Spike110" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="109" unique_id=1155345753 instance=ExtResource("2_b5umm")]
+position = Vector2(6538, -32)
+
+[node name="Spike111" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="110" unique_id=26450500 instance=ExtResource("2_b5umm")]
+position = Vector2(6602, -32)
+
+[node name="Spike112" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="111" unique_id=1272185168 instance=ExtResource("2_b5umm")]
+position = Vector2(6666, -32)
+
+[node name="Spike113" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="112" unique_id=1156039638 instance=ExtResource("2_b5umm")]
+position = Vector2(6730, -32)
+
+[node name="Spike114" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="113" unique_id=1744378771 instance=ExtResource("2_b5umm")]
+position = Vector2(6794, -32)
+
+[node name="Spike115" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="114" unique_id=354101904 instance=ExtResource("2_b5umm")]
+position = Vector2(6858, -32)
+
+[node name="Spike116" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="115" unique_id=1322084073 instance=ExtResource("2_b5umm")]
+position = Vector2(6922, -32)
+
+[node name="Spike117" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="116" unique_id=1911528767 instance=ExtResource("2_b5umm")]
+position = Vector2(6986, -32)
+
+[node name="Spike118" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="117" unique_id=144257417 instance=ExtResource("2_b5umm")]
+position = Vector2(7050, -32)
+
+[node name="Spike119" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="118" unique_id=1746642214 instance=ExtResource("2_b5umm")]
+position = Vector2(7114, -32)
+
+[node name="Spike120" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="119" unique_id=708774573 instance=ExtResource("2_b5umm")]
+position = Vector2(7178, -32)
+
+[node name="Spike121" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="120" unique_id=90411183 instance=ExtResource("2_b5umm")]
+position = Vector2(7242, -32)
+
+[node name="Spike122" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="121" unique_id=957935374 instance=ExtResource("2_b5umm")]
+position = Vector2(7306, -32)
+
+[node name="Spike123" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="122" unique_id=66550558 instance=ExtResource("2_b5umm")]
+position = Vector2(7370, -32)
+
+[node name="Spike124" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="123" unique_id=1566165861 instance=ExtResource("2_b5umm")]
+position = Vector2(7434, -32)
+
+[node name="Spike125" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="124" unique_id=1560193430 instance=ExtResource("2_b5umm")]
+position = Vector2(7498, -32)
+
+[node name="Spike126" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="125" unique_id=258957992 instance=ExtResource("2_b5umm")]
+position = Vector2(7562, -32)
+
+[node name="Spike127" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="126" unique_id=450901596 instance=ExtResource("2_b5umm")]
+position = Vector2(7626, -32)
+
+[node name="Spike128" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="127" unique_id=1088296384 instance=ExtResource("2_b5umm")]
+position = Vector2(7690, -32)
+
+[node name="Spike129" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="128" unique_id=452153578 instance=ExtResource("2_b5umm")]
+position = Vector2(7754, -32)
+
+[node name="Spike130" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="129" unique_id=1658579918 instance=ExtResource("2_b5umm")]
+position = Vector2(7818, -32)
+
+[node name="Spike131" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="130" unique_id=360065900 instance=ExtResource("2_b5umm")]
+position = Vector2(7882, -32)
+
+[node name="Spike132" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="131" unique_id=1787236840 instance=ExtResource("2_b5umm")]
+position = Vector2(7946, -32)
+
+[node name="Spike133" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="132" unique_id=652106183 instance=ExtResource("2_b5umm")]
+position = Vector2(8010, -32)
+
+[node name="Spike134" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="133" unique_id=609888609 instance=ExtResource("2_b5umm")]
+position = Vector2(8074, -32)
+
+[node name="Spike135" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="134" unique_id=56502529 instance=ExtResource("2_b5umm")]
+position = Vector2(8138, -32)
+
+[node name="Spike136" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="135" unique_id=234241529 instance=ExtResource("2_b5umm")]
+position = Vector2(8202, -32)
+
+[node name="Spike137" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="136" unique_id=2039821867 instance=ExtResource("2_b5umm")]
+position = Vector2(8266, -32)
+
+[node name="Spike138" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="137" unique_id=1050720470 instance=ExtResource("2_b5umm")]
+position = Vector2(8330, -32)
+
+[node name="Spike139" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="138" unique_id=419463370 instance=ExtResource("2_b5umm")]
+position = Vector2(8394, -32)
+
+[node name="Spike140" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="139" unique_id=1893153283 instance=ExtResource("2_b5umm")]
+position = Vector2(8458, -32)
+
+[node name="Spike141" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="140" unique_id=481306347 instance=ExtResource("2_b5umm")]
+position = Vector2(8522, -32)
+
+[node name="Spike142" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="141" unique_id=1475565743 instance=ExtResource("2_b5umm")]
+position = Vector2(8586, -32)
+
+[node name="Spike143" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="142" unique_id=1112140333 instance=ExtResource("2_b5umm")]
+position = Vector2(8650, -32)
+
+[node name="Spike144" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="143" unique_id=1924898726 instance=ExtResource("2_b5umm")]
+position = Vector2(8714, -32)
+
+[node name="Spike145" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="144" unique_id=833682160 instance=ExtResource("2_b5umm")]
+position = Vector2(8778, -32)
+
+[node name="Spike146" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="145" unique_id=189730077 instance=ExtResource("2_b5umm")]
+position = Vector2(8842, -32)
+
+[node name="Spike147" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="146" unique_id=504870446 instance=ExtResource("2_b5umm")]
+position = Vector2(8906, -32)
+
+[node name="Spike148" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="147" unique_id=1319011417 instance=ExtResource("2_b5umm")]
+position = Vector2(8970, -32)
+
+[node name="Spike149" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="148" unique_id=1492419901 instance=ExtResource("2_b5umm")]
+position = Vector2(9034, -32)
+
+[node name="Spike150" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="149" unique_id=779528084 instance=ExtResource("2_b5umm")]
+position = Vector2(9098, -32)
+
+[node name="Spike151" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="150" unique_id=848750097 instance=ExtResource("2_b5umm")]
+position = Vector2(9162, -32)
+
+[node name="Spike152" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="151" unique_id=1656425439 instance=ExtResource("2_b5umm")]
+position = Vector2(9226, -32)
+
+[node name="Spike153" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="152" unique_id=1260947578 instance=ExtResource("2_b5umm")]
+position = Vector2(9290, -32)
+
+[node name="Spike154" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="153" unique_id=721722133 instance=ExtResource("2_b5umm")]
+position = Vector2(9354, -32)
+
+[node name="Spike155" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="154" unique_id=1907146162 instance=ExtResource("2_b5umm")]
+position = Vector2(9418, -32)
+
+[node name="Spike156" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="155" unique_id=695805583 instance=ExtResource("2_b5umm")]
+position = Vector2(9482, -32)
+
+[node name="Spike157" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="156" unique_id=340470377 instance=ExtResource("2_b5umm")]
+position = Vector2(9546, -32)
+
+[node name="Spike158" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="157" unique_id=1009125894 instance=ExtResource("2_b5umm")]
+position = Vector2(9610, -32)
+
+[node name="Spike159" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="158" unique_id=1783458917 instance=ExtResource("2_b5umm")]
+position = Vector2(9674, -32)
+
+[node name="Spike160" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="159" unique_id=1077705261 instance=ExtResource("2_b5umm")]
+position = Vector2(9738, -32)
+
+[node name="Spike161" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="160" unique_id=319674062 instance=ExtResource("2_b5umm")]
+position = Vector2(9802, -32)
+
+[node name="Spike162" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="161" unique_id=365614357 instance=ExtResource("2_b5umm")]
+position = Vector2(9866, -32)
+
+[node name="Spike163" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="162" unique_id=2088614591 instance=ExtResource("2_b5umm")]
+position = Vector2(9930, -32)
+
+[node name="Spike164" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="163" unique_id=504401904 instance=ExtResource("2_b5umm")]
+position = Vector2(9994, -32)
+
+[node name="Spike165" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="164" unique_id=1173024508 instance=ExtResource("2_b5umm")]
+position = Vector2(10058, -32)
+
+[node name="Spike166" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="165" unique_id=47248300 instance=ExtResource("2_b5umm")]
+position = Vector2(10122, -32)
+
+[node name="Spike167" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="166" unique_id=1913706812 instance=ExtResource("2_b5umm")]
+position = Vector2(10186, -32)
+
+[node name="Spike168" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="167" unique_id=203294891 instance=ExtResource("2_b5umm")]
+position = Vector2(10250, -32)
+
+[node name="Spike169" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="168" unique_id=1158015531 instance=ExtResource("2_b5umm")]
+position = Vector2(10314, -32)
+
+[node name="Spike170" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="169" unique_id=529334908 instance=ExtResource("2_b5umm")]
+position = Vector2(10378, -32)
+
+[node name="Spike171" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="170" unique_id=523196234 instance=ExtResource("2_b5umm")]
+position = Vector2(10442, -32)
+
+[node name="Spike172" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="171" unique_id=1213779558 instance=ExtResource("2_b5umm")]
+position = Vector2(10506, -32)
+
+[node name="Spike173" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="172" unique_id=801716418 instance=ExtResource("2_b5umm")]
+position = Vector2(10570, -32)
+
+[node name="Spike174" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="173" unique_id=2005630385 instance=ExtResource("2_b5umm")]
+position = Vector2(10634, -32)
+
+[node name="Spike175" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="174" unique_id=1582259621 instance=ExtResource("2_b5umm")]
+position = Vector2(10698, -32)
+
+[node name="Spike176" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="175" unique_id=1036735915 instance=ExtResource("2_b5umm")]
+position = Vector2(10762, -32)
+
+[node name="Spike177" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="176" unique_id=833201182 instance=ExtResource("2_b5umm")]
+position = Vector2(10826, -32)
+
+[node name="Spike178" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="177" unique_id=1414727752 instance=ExtResource("2_b5umm")]
+position = Vector2(10890, -32)
+
+[node name="Spike179" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="178" unique_id=1836649818 instance=ExtResource("2_b5umm")]
+position = Vector2(10954, -32)
+
+[node name="Spike180" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="179" unique_id=1165185075 instance=ExtResource("2_b5umm")]
+position = Vector2(11018, -32)
+
+[node name="Spike181" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="180" unique_id=923144494 instance=ExtResource("2_b5umm")]
+position = Vector2(11082, -32)
+
+[node name="Spike182" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="181" unique_id=1440458633 instance=ExtResource("2_b5umm")]
+position = Vector2(11146, -32)
+
+[node name="Spike183" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="182" unique_id=958798941 instance=ExtResource("2_b5umm")]
+position = Vector2(11210, -32)
+
+[node name="Spike184" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="183" unique_id=789145394 instance=ExtResource("2_b5umm")]
+position = Vector2(11274, -32)
+
+[node name="Spike185" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="184" unique_id=1498931844 instance=ExtResource("2_b5umm")]
+position = Vector2(11338, -32)
+
+[node name="Spike186" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="185" unique_id=986450388 instance=ExtResource("2_b5umm")]
+position = Vector2(11402, -32)
+
+[node name="Spike187" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="186" unique_id=463413757 instance=ExtResource("2_b5umm")]
+position = Vector2(11466, -32)
+
+[node name="Spike188" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="187" unique_id=1526952476 instance=ExtResource("2_b5umm")]
+position = Vector2(11530, -32)
+
+[node name="Spike189" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="188" unique_id=822113699 instance=ExtResource("2_b5umm")]
+position = Vector2(11594, -32)
+
+[node name="Spike190" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="189" unique_id=56319032 instance=ExtResource("2_b5umm")]
+position = Vector2(11658, -32)
+
+[node name="Jumper" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="0" unique_id=745182023 instance=ExtResource("3_ixs1f")]
+position = Vector2(-4, -150)
+
+[node name="Jumper2" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="1" unique_id=1560180820 instance=ExtResource("3_ixs1f")]
+position = Vector2(677, -540)
+
+[node name="Jumper3" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="2" unique_id=535352332 instance=ExtResource("3_ixs1f")]
+position = Vector2(1616, -777)
+
+[node name="Jumper4" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="3" unique_id=134726415 instance=ExtResource("3_ixs1f")]
+position = Vector2(4354, -1014)
+
+[node name="Jumper5" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="4" unique_id=444845941 instance=ExtResource("3_ixs1f")]
+position = Vector2(6322, -981)
+
+[node name="Jumper6" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="5" unique_id=957877304 instance=ExtResource("3_ixs1f")]
+position = Vector2(9939, -1054)
+
+[node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
+curve = SubResource("Curve2D_ixs1f")
+
+[node name="Carrot" parent="." index="10" unique_id=1781023108]
+position = Vector2(11810, -128)
+
+[node name="Label" parent="." index="12" unique_id=1522990720]
+text = "Level 11: Whiplash"
+
+[editable path="Terrain"]
