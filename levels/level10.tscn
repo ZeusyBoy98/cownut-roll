@@ -1,0 +1,196 @@
+[gd_scene format=3 uid="uid://rnq2betyqb5h"]
+
+[ext_resource type="PackedScene" uid="uid://c42jmwar33an8" path="res://scenes/level.tscn" id="1_yeftp"]
+[ext_resource type="PackedScene" uid="uid://cwutsxtjpy7ka" path="res://scenes/jumper.tscn" id="2_qxn2e"]
+[ext_resource type="PackedScene" uid="uid://bgg74fyr8i2aq" path="res://scenes/spike.tscn" id="3_0gtow"]
+[ext_resource type="PackedScene" uid="uid://cc3ina3bhtfsr" path="res://scenes/plank.tscn" id="3_cshbl"]
+
+[sub_resource type="Curve2D" id="Curve2D_cshbl"]
+bake_interval = 20.0
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -480, 0, 0, 0, 0, 0, 4130, 0)
+}
+point_count = 2
+
+[node name="root" unique_id=1554296210 instance=ExtResource("1_yeftp")]
+
+[node name="Plank" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="0" unique_id=752534717 instance=ExtResource("3_cshbl")]
+position = Vector2(1862, -2048)
+rotation = 1.5707964
+scale = Vector2(1, 20)
+
+[node name="Spike" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="0" unique_id=152771986 instance=ExtResource("3_0gtow")]
+position = Vector2(-4, -524)
+
+[node name="Spike2" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="1" unique_id=30842389 instance=ExtResource("3_0gtow")]
+position = Vector2(494, -115)
+
+[node name="Spike3" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="2" unique_id=894892961 instance=ExtResource("3_0gtow")]
+position = Vector2(987, -524)
+
+[node name="Spike4" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="3" unique_id=1477362207 instance=ExtResource("3_0gtow")]
+position = Vector2(1493, -126)
+
+[node name="Spike5" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="4" unique_id=1339275556 instance=ExtResource("3_0gtow")]
+position = Vector2(1969, -551)
+
+[node name="Spike6" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="5" unique_id=1358940139 instance=ExtResource("3_0gtow")]
+position = Vector2(2581, -131)
+
+[node name="Spike7" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="6" unique_id=139515009 instance=ExtResource("3_0gtow")]
+position = Vector2(3112, -564)
+
+[node name="Spike8" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="7" unique_id=1457493617 instance=ExtResource("3_0gtow")]
+position = Vector2(3726, -166)
+
+[node name="Spike9" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="8" unique_id=245582680 instance=ExtResource("3_0gtow")]
+position = Vector2(3745, -1181)
+
+[node name="Spike10" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="9" unique_id=863601533 instance=ExtResource("3_0gtow")]
+position = Vector2(2595, -1167)
+
+[node name="Spike11" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="10" unique_id=1574872145 instance=ExtResource("3_0gtow")]
+position = Vector2(1485, -1162)
+
+[node name="Spike12" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="11" unique_id=314746729 instance=ExtResource("3_0gtow")]
+position = Vector2(499, -1159)
+
+[node name="Spike13" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="12" unique_id=270892820 instance=ExtResource("3_0gtow")]
+position = Vector2(973, -1792)
+
+[node name="Spike14" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="13" unique_id=1103213167 instance=ExtResource("3_0gtow")]
+position = Vector2(12, -1803)
+
+[node name="Spike15" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="14" unique_id=1119403181 instance=ExtResource("3_0gtow")]
+position = Vector2(1966, -1803)
+
+[node name="Spike16" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="15" unique_id=1496690867 instance=ExtResource("3_0gtow")]
+position = Vector2(3133, -1822)
+
+[node name="Spike17" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="16" unique_id=1178008259 instance=ExtResource("3_0gtow")]
+position = Vector2(4267, -1817)
+
+[node name="Spike18" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="17" unique_id=1121164783 instance=ExtResource("3_0gtow")]
+position = Vector2(4243, -661)
+
+[node name="Spike19" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="18" unique_id=1062935485 instance=ExtResource("3_0gtow")]
+position = Vector2(4243, -661)
+
+[node name="Jumper" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="0" unique_id=745182023 instance=ExtResource("2_qxn2e")]
+position = Vector2(-22, -16)
+
+[node name="Jumper2" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="1" unique_id=927350496 instance=ExtResource("2_qxn2e")]
+position = Vector2(106, -16)
+
+[node name="Jumper3" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="2" unique_id=436835026 instance=ExtResource("2_qxn2e")]
+position = Vector2(234, -16)
+
+[node name="Jumper4" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="3" unique_id=338594846 instance=ExtResource("2_qxn2e")]
+position = Vector2(-406, -16)
+
+[node name="Jumper5" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="4" unique_id=472508889 instance=ExtResource("2_qxn2e")]
+position = Vector2(-278, -16)
+
+[node name="Jumper6" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="5" unique_id=1351636641 instance=ExtResource("2_qxn2e")]
+position = Vector2(-150, -16)
+
+[node name="Jumper7" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="6" unique_id=1510584871 instance=ExtResource("2_qxn2e")]
+position = Vector2(746, -16)
+
+[node name="Jumper8" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="7" unique_id=1226327016 instance=ExtResource("2_qxn2e")]
+position = Vector2(874, -16)
+
+[node name="Jumper9" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="8" unique_id=620008973 instance=ExtResource("2_qxn2e")]
+position = Vector2(1002, -16)
+
+[node name="Jumper10" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="9" unique_id=3438137 instance=ExtResource("2_qxn2e")]
+position = Vector2(362, -16)
+
+[node name="Jumper11" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="10" unique_id=929639556 instance=ExtResource("2_qxn2e")]
+position = Vector2(490, -16)
+
+[node name="Jumper12" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="11" unique_id=243873337 instance=ExtResource("2_qxn2e")]
+position = Vector2(618, -16)
+
+[node name="Jumper13" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="12" unique_id=1422290982 instance=ExtResource("2_qxn2e")]
+position = Vector2(1514, -16)
+
+[node name="Jumper14" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="13" unique_id=1963324865 instance=ExtResource("2_qxn2e")]
+position = Vector2(1642, -16)
+
+[node name="Jumper15" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="14" unique_id=775243878 instance=ExtResource("2_qxn2e")]
+position = Vector2(1770, -16)
+
+[node name="Jumper16" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="15" unique_id=592619584 instance=ExtResource("2_qxn2e")]
+position = Vector2(1130, -16)
+
+[node name="Jumper17" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="16" unique_id=769883704 instance=ExtResource("2_qxn2e")]
+position = Vector2(1258, -16)
+
+[node name="Jumper18" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="17" unique_id=589492087 instance=ExtResource("2_qxn2e")]
+position = Vector2(1386, -16)
+
+[node name="Jumper19" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="18" unique_id=562783279 instance=ExtResource("2_qxn2e")]
+position = Vector2(2282, -16)
+
+[node name="Jumper20" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="19" unique_id=1148154746 instance=ExtResource("2_qxn2e")]
+position = Vector2(2410, -16)
+
+[node name="Jumper21" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="20" unique_id=2054149625 instance=ExtResource("2_qxn2e")]
+position = Vector2(2538, -16)
+
+[node name="Jumper22" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="21" unique_id=1496735534 instance=ExtResource("2_qxn2e")]
+position = Vector2(1898, -16)
+
+[node name="Jumper23" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="22" unique_id=417381284 instance=ExtResource("2_qxn2e")]
+position = Vector2(2026, -16)
+
+[node name="Jumper24" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="23" unique_id=294339752 instance=ExtResource("2_qxn2e")]
+position = Vector2(2154, -16)
+
+[node name="Jumper25" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="24" unique_id=1232450294 instance=ExtResource("2_qxn2e")]
+position = Vector2(3050, -16)
+
+[node name="Jumper26" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="25" unique_id=681797893 instance=ExtResource("2_qxn2e")]
+position = Vector2(3178, -16)
+
+[node name="Jumper27" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="26" unique_id=2046950334 instance=ExtResource("2_qxn2e")]
+position = Vector2(3306, -16)
+
+[node name="Jumper28" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="27" unique_id=1925612849 instance=ExtResource("2_qxn2e")]
+position = Vector2(2666, -16)
+
+[node name="Jumper29" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="28" unique_id=156842315 instance=ExtResource("2_qxn2e")]
+position = Vector2(2794, -16)
+
+[node name="Jumper30" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="29" unique_id=1395871452 instance=ExtResource("2_qxn2e")]
+position = Vector2(2922, -16)
+
+[node name="Jumper31" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="30" unique_id=1747081907 instance=ExtResource("2_qxn2e")]
+position = Vector2(3818, -16)
+
+[node name="Jumper32" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="31" unique_id=1488815543 instance=ExtResource("2_qxn2e")]
+position = Vector2(3946, -16)
+
+[node name="Jumper33" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="32" unique_id=1701165104 instance=ExtResource("2_qxn2e")]
+position = Vector2(4074, -16)
+
+[node name="Jumper34" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="33" unique_id=307465361 instance=ExtResource("2_qxn2e")]
+position = Vector2(3434, -16)
+
+[node name="Jumper35" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="34" unique_id=1020438038 instance=ExtResource("2_qxn2e")]
+position = Vector2(3562, -16)
+
+[node name="Jumper36" parent="Jumpers" parent_id_path=PackedInt32Array(2090247592) index="35" unique_id=1908030783 instance=ExtResource("2_qxn2e")]
+position = Vector2(3690, -16)
+
+[node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
+curve = SubResource("Curve2D_cshbl")
+
+[node name="Carrot" parent="." index="10" unique_id=1781023108]
+position = Vector2(4266, -128)
+
+[node name="Label" parent="." index="12" unique_id=1522990720]
+text = "Level 10: Boingboing"
+
+[editable path="Terrain"]
