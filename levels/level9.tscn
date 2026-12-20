@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://d4mu0n3y2hj7r"]
+
+[ext_resource type="PackedScene" uid="uid://c42jmwar33an8" path="res://scenes/level.tscn" id="1_lwt4d"]
+[ext_resource type="PackedScene" uid="uid://cc3ina3bhtfsr" path="res://scenes/plank.tscn" id="2_tcv6n"]
+[ext_resource type="PackedScene" uid="uid://dmxoki30j07hd" path="res://scenes/switch.tscn" id="3_6mid5"]
+[ext_resource type="PackedScene" uid="uid://cygqg3q1nqirt" path="res://scenes/door.tscn" id="4_6mid5"]
+
+[sub_resource type="Curve2D" id="Curve2D_tcv6n"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -480, 0, 0, 0, 0, 0, 1024, 0, -512, 0, 512, 0, 2754, 3208, 0, 0, 0, 0, 3838, 2720, 0, 0, 0, 0, 3848, 3244, 0, 0, 0, 0, 5755, 3304, 0, 0, 0, 0, 5669, 1930, -494.8321, 25.705563, 494.8321, -25.705563, 6706, 3233, -408.0103, -35.479156, 408.0103, 35.479156, 8043, 746, -731.7576, -44.348946, 731.7576, 44.348946, 9245, 3228, 0, 0, 0, 0, 11674, 1880)
+}
+point_count = 11
+
+[node name="root" unique_id=1554296210 instance=ExtResource("1_lwt4d")]
+
+[node name="Plank" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="0" unique_id=752534717 instance=ExtResource("2_tcv6n")]
+position = Vector2(410, -272)
+rotation = 1.5707964
+
+[node name="Plank2" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="1" unique_id=1340075263 instance=ExtResource("2_tcv6n")]
+position = Vector2(298, -1536)
+scale = Vector2(1, 10)
+
+[node name="Plank3" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="2" unique_id=233381716 instance=ExtResource("2_tcv6n")]
+position = Vector2(5420, 1268)
+rotation = 1.5707964
+scale = Vector2(1, 4)
+
+[node name="Plank4" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="3" unique_id=1403287214 instance=ExtResource("2_tcv6n")]
+position = Vector2(8156.0005, 151)
+rotation = 1.5707964
+scale = Vector2(1, 3)
+
+[node name="Plank5" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="4" unique_id=262104994 instance=ExtResource("2_tcv6n")]
+position = Vector2(11698, -935)
+scale = Vector2(1, 20)
+
+[node name="Switch" parent="Switches" parent_id_path=PackedInt32Array(1250726405) index="0" unique_id=1597927509 node_paths=PackedStringArray("targets") instance=ExtResource("3_6mid5")]
+position = Vector2(442, -64)
+targets = [NodePath("../../Doors/Door"), NodePath("../../Doors/Door2")]
+
+[node name="Door" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="0" unique_id=1996749508 instance=ExtResource("4_6mid5")]
+position = Vector2(11698, 1625)
+open = true
+speed = 5.0
+
+[node name="Door2" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="1" unique_id=1254729589 instance=ExtResource("4_6mid5")]
+position = Vector2(522, -256)
+speed = 0.05
+
+[node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
+curve = SubResource("Curve2D_tcv6n")
+
+[node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
+build_mode = 1
+
+[node name="Label" parent="." index="11" unique_id=1522990720]
+offset_left = -380.0
+offset_top = -275.0
+offset_right = 495.0
+offset_bottom = -187.0
+text = "Level 9: Speedrun"
+
+[editable path="Terrain"]
