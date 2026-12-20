@@ -2,6 +2,7 @@ extends AnimatableBody2D
 
 @export var open = false
 @export var speed = 0.5
+@export var reverse = false
 @export_enum("slide", "rotate") var type: String = "slide"
 
 var closedPosition: Vector2
@@ -32,5 +33,5 @@ func _target_position() -> Vector2:
 
 func _target_rotation() -> float:
 	if type == "rotate" and open:
-		return closedRotation + 90
+		return closedRotation + (-90 if reverse else 90)
 	return closedRotation
