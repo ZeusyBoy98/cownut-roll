@@ -26,7 +26,9 @@ func _rebuild() -> void:
 		var before = top[max(i - 1, 0)]
 		var after = top[min(i + 1, top.size() - 1)]
 		surface.append(top[i] + (after - before).orthogonal().normalized() * side * half)
+	surface = _remove_loops(surface)
 	surface = _simplify(surface, 0.5)
+	surface = _remove_loops(surface)
 	
 	var bottom = surface[0].y
 	for point in surface:
@@ -64,4 +66,22 @@ func _simplify(points: PackedVector2Array, tolerance: float) -> PackedVector2Arr
 	for i in points.size():
 		if keep[i]:
 			result.append(points[i])
+	return result
+
+func _remove_loops(points: PackedVector2Array) -> PackedVector2Array:
+	var result = points.duplicate()
+	var i = 0
+	while i < result.size() - 3:
+		var cut = false
+		for j in range(i + 2, min(i + 16, result.size() - 1)):
+			var hit = Geometry2D.segment_intersects_segment(result[i], result[i + 1], result[j], result[j + 1])
+			if hit != null:
+				var fixed = result.slice(0, i + 1)
+				fixed.append(hit)
+				fixed.append_array(result.slice(j + 1))
+				result = fixed
+				cut = true
+				break
+		if not cut:
+			i += 1
 	return result

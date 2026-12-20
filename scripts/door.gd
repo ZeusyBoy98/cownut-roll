@@ -13,8 +13,7 @@ func _ready() -> void:
 	closedPosition = position
 	closedRotation = rotation_degrees
 	if open:
-		position = _target_position()
-		rotation_degrees = _target_rotation()
+		transform = Transform2D(deg_to_rad(_target_rotation()), _target_position())
 
 func toggle() -> void:
 	open = not open

@@ -1,7 +1,7 @@
 extends Node
 
 var levels = "res://levels/level"
-var total = 8
+var total = 11
 var current = 0
 
 func next():
