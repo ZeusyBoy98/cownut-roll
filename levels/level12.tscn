@@ -6,18 +6,28 @@
 [ext_resource type="PackedScene" uid="uid://cjae0oqefwt6l" path="res://scenes/button.tscn" id="3_oogc7"]
 [ext_resource type="PackedScene" uid="uid://cygqg3q1nqirt" path="res://scenes/door.tscn" id="3_qyeqj"]
 [ext_resource type="PackedScene" uid="uid://dmxoki30j07hd" path="res://scenes/switch.tscn" id="4_uxcul"]
+[ext_resource type="PackedScene" uid="uid://bgg74fyr8i2aq" path="res://scenes/spike.tscn" id="7_2jkgd"]
 
 [sub_resource type="Curve2D" id="Curve2D_qyeqj"]
 bake_interval = 20.0
 _data = {
-"points": PackedVector2Array(0, 0, 0, 0, -480, 0, 0, 0, 0, 0, 1024, 0)
+"points": PackedVector2Array(0, 0, 0, 0, -480, 0, 0, 0, 0, 0, 1024, 0, 0, 0, 0, 0, 1024, 1024, 0, 0, 0, 0, 1112, 1024, 0, 0, 0, 0, 1112, 0, 0, 0, 0, 0, 4096, 0)
 }
-point_count = 2
+point_count = 6
 
 [node name="root" unique_id=1554296210 instance=ExtResource("1_gbl8d")]
 
 [node name="Block" parent="Blocks" parent_id_path=PackedInt32Array(1207696159) index="0" unique_id=1674181608 instance=ExtResource("2_ie7k3")]
 position = Vector2(-377, -402)
+
+[node name="Block3" parent="Blocks" parent_id_path=PackedInt32Array(1207696159) index="1" unique_id=705578945 instance=ExtResource("2_ie7k3")]
+position = Vector2(739, -933)
+
+[node name="Block2" parent="Blocks" parent_id_path=PackedInt32Array(1207696159) index="2" unique_id=1822019190 instance=ExtResource("2_ie7k3")]
+position = Vector2(937, -531)
+
+[node name="Block4" parent="Blocks" parent_id_path=PackedInt32Array(1207696159) index="3" unique_id=868957594 instance=ExtResource("2_ie7k3")]
+position = Vector2(2132, -378)
 
 [node name="Plank" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="0" unique_id=752534717 instance=ExtResource("2_bm2c4")]
 position = Vector2(-256, -256)
@@ -27,6 +37,30 @@ scale = Vector2(1, 2)
 position = Vector2(-368, -528)
 rotation = 1.5707964
 
+[node name="Plank4" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="2" unique_id=1661642926 instance=ExtResource("2_bm2c4")]
+position = Vector2(863, -767)
+scale = Vector2(1, 2)
+
+[node name="Plank5" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="3" unique_id=438895313 instance=ExtResource("2_bm2c4")]
+position = Vector2(751, -1039)
+rotation = 1.5707964
+
+[node name="Plank6" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="4" unique_id=1479491992 instance=ExtResource("2_bm2c4")]
+position = Vector2(751, -495)
+rotation = 1.5707964
+
+[node name="Plank3" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="5" unique_id=2027622454 instance=ExtResource("2_bm2c4")]
+position = Vector2(607, -1280)
+scale = Vector2(1, 8)
+
+[node name="Plank7" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="6" unique_id=2021957111 instance=ExtResource("2_bm2c4")]
+position = Vector2(1447, -1280)
+scale = Vector2(1, 8)
+
+[node name="Plank8" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="7" unique_id=718898139 instance=ExtResource("2_bm2c4")]
+position = Vector2(2471, -1280)
+scale = Vector2(1, 8)
+
 [node name="Switch" parent="Switches" parent_id_path=PackedInt32Array(1250726405) index="0" unique_id=1597927509 node_paths=PackedStringArray("targets") instance=ExtResource("4_uxcul")]
 position = Vector2(-140, -70)
 targets = [NodePath("../../Doors/Door")]
@@ -34,12 +68,41 @@ single = true
 
 [node name="Button" parent="Buttons" parent_id_path=PackedInt32Array(682838384) index="0" unique_id=1985124309 node_paths=PackedStringArray("targets") instance=ExtResource("3_oogc7")]
 position = Vector2(-370, -70)
-targets = [NodePath("../../Doors/Door")]
+targets = [NodePath("../../Doors/Door"), NodePath("../../Doors/Door2")]
+
+[node name="Button2" parent="Buttons" parent_id_path=PackedInt32Array(682838384) index="1" unique_id=628171774 node_paths=PackedStringArray("targets") instance=ExtResource("3_oogc7")]
+position = Vector2(749, -575)
+targets = [NodePath("../../Doors/Door4")]
+
+[node name="Button3" parent="Buttons" parent_id_path=PackedInt32Array(682838384) index="2" unique_id=328747896 node_paths=PackedStringArray("targets") instance=ExtResource("3_oogc7")]
+position = Vector2(1077, 961)
+targets = [NodePath("../../Doors/Door2"), NodePath("../../Doors/Door3")]
+
+[node name="Button4" parent="Buttons" parent_id_path=PackedInt32Array(682838384) index="3" unique_id=732384560 node_paths=PackedStringArray("targets") instance=ExtResource("3_oogc7")]
+position = Vector2(1797, -64)
+targets = [NodePath("../../Doors/Door5")]
 
 [node name="Door" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="0" unique_id=1996749508 instance=ExtResource("3_qyeqj")]
 position = Vector2(-528, -317)
 rotation = -1.5707964
 direction = "LEFT"
+
+[node name="Door3" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="1" unique_id=1322998025 instance=ExtResource("3_qyeqj")]
+position = Vector2(591, -828)
+rotation = -1.5707964
+direction = "LEFT"
+
+[node name="Door2" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="2" unique_id=88808097 instance=ExtResource("3_qyeqj")]
+position = Vector2(607, -256)
+
+[node name="Door4" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="3" unique_id=1881615489 instance=ExtResource("3_qyeqj")]
+position = Vector2(1447, -256)
+
+[node name="Door5" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="4" unique_id=1785527031 instance=ExtResource("3_qyeqj")]
+position = Vector2(2471, -256)
+
+[node name="Spike" parent="Spikes" parent_id_path=PackedInt32Array(490517822) index="0" unique_id=152771986 instance=ExtResource("7_2jkgd")]
+position = Vector2(1077, 993)
 
 [node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
 curve = SubResource("Curve2D_qyeqj")

@@ -3,12 +3,16 @@ extends StaticBody2D
 
 @onready var path = $Path2D
 
+var watchedCurve: Curve2D
+var watchedTransform: Transform2D
+
 func _ready() -> void:
 	if path.curve == null:
 		path.curve = Curve2D.new()
 	path.curve.bake_interval = 20
 	if not path.curve.changed.is_connected(_rebuild):
 		path.curve.changed.connect(_rebuild)
+	_watch()
 	_rebuild()
 
 func _rebuild() -> void:
@@ -16,6 +20,9 @@ func _rebuild() -> void:
 		return
 	var top = path.transform * path.curve.get_baked_points()
 	if top.size() < 2:
+		$Line2D.points = PackedVector2Array()
+		$Polygon2D.polygon = PackedVector2Array()
+		$CollisionPolygon2D.polygon = PackedVector2Array()
 		return
 	$Line2D.points = top
 	
@@ -40,6 +47,10 @@ func _rebuild() -> void:
 	polygon.append(Vector2(surface[0].x, bottom))
 	$Polygon2D.polygon = polygon
 	$CollisionPolygon2D.polygon = polygon
+	
+	if Engine.is_editor_hint() and (path.curve != watchedCurve or path.transform != watchedTransform):
+		_watch()
+		_rebuild()
 
 func _simplify(points: PackedVector2Array, tolerance: float) -> PackedVector2Array:
 	var keep = []
@@ -85,3 +96,15 @@ func _remove_loops(points: PackedVector2Array) -> PackedVector2Array:
 		if not cut:
 			i += 1
 	return result
+
+func _watch():
+	if path.curve == null:
+		path.curve = Curve2D.new()
+	if watchedCurve and watchedCurve.changeed.is_connected(_rebuild):
+		watchedCurve.changed.disconnect(_rebuild)
+	watchedCurve = path.curve
+	watchedTransform = path.transform
+	if watchedCurve.bake_interval != 20:
+		watchedCurve.bake_interval = 20
+	if not watchedCurve.change.is_connected(_rebuild):
+		watchedCurve.change.is_connected(_rebuild)

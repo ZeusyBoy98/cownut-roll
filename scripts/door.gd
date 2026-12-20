@@ -17,6 +17,7 @@ func _ready() -> void:
 		transform = Transform2D(deg_to_rad(_target_rotation()), _target_position())
 
 func toggle() -> void:
+	_wake()
 	open = not open
 	if tween:
 		tween.kill()
@@ -41,3 +42,14 @@ func _target_rotation() -> float:
 	if type == "rotate" and open:
 		return closedRotation + (-90 if reverse else 90)
 	return closedRotation
+
+func _wake():
+	var shape = $CollisionShape2D
+	var check = PhysicsShapeQueryParameters2D.new()
+	check.shape = shape.shape
+	check.transform = shape.global_transform
+	check.margin = 4.0
+	check.exclude = [get_rid()]
+	for hit in get_world_2d().direct_space_state.intersect_shape(check, 32):
+		if hit.collider is RigidBody2D:
+			hit.collider.sleeping = false
