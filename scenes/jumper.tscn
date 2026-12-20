@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cwutsxtjpy7ka"]
+
+[ext_resource type="Script" uid="uid://b6wa7eas8voxi" path="res://scripts/jumper.gd" id="1_qi757"]
+[ext_resource type="Texture2D" uid="uid://cjw3sgxrev3dl" path="res://icon.svg" id="1_tdonl"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qi757"]
+size = Vector2(128, 128)
+
+[node name="Jumper" type="Area2D" unique_id=745182023]
+scale = Vector2(1, 0.2)
+script = ExtResource("1_qi757")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=454326153]
+shape = SubResource("RectangleShape2D_qi757")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1721777415]
+texture = ExtResource("1_tdonl")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
