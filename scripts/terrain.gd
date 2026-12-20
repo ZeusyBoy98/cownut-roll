@@ -100,11 +100,11 @@ func _remove_loops(points: PackedVector2Array) -> PackedVector2Array:
 func _watch():
 	if path.curve == null:
 		path.curve = Curve2D.new()
-	if watchedCurve and watchedCurve.changeed.is_connected(_rebuild):
+	if watchedCurve and watchedCurve.changed.is_connected(_rebuild):
 		watchedCurve.changed.disconnect(_rebuild)
 	watchedCurve = path.curve
 	watchedTransform = path.transform
 	if watchedCurve.bake_interval != 20:
 		watchedCurve.bake_interval = 20
-	if not watchedCurve.change.is_connected(_rebuild):
-		watchedCurve.change.is_connected(_rebuild)
+	if not watchedCurve.changed.is_connected(_rebuild):
+		watchedCurve.changed.is_connected(_rebuild)
