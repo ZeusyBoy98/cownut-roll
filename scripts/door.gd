@@ -3,6 +3,7 @@ extends AnimatableBody2D
 @export var open = false
 @export var speed = 0.5
 @export var reverse = false
+@export_enum("UP", "DOWN", "LEFT", "RIGHT") var direction: String = "UP"
 @export_enum("slide", "rotate") var type: String = "slide"
 
 var closedPosition: Vector2
@@ -27,7 +28,13 @@ func toggle() -> void:
 
 func _target_position() -> Vector2:
 	if type == "slide" and open:
-		return closedPosition + Vector2.UP * 256
+		var chosen = Vector2.UP
+		match direction:
+			"UP": chosen = Vector2.UP
+			"DOWN":  chosen = Vector2.DOWN
+			"LEFT": chosen = Vector2.LEFT
+			"RIGHT": chosen = Vector2.RIGHT
+		return closedPosition + chosen * 256
 	return closedPosition
 
 func _target_rotation() -> float:

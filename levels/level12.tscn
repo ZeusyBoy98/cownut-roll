@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://ufmmqypf73n4"]
+
+[ext_resource type="PackedScene" uid="uid://c42jmwar33an8" path="res://scenes/level.tscn" id="1_gbl8d"]
+[ext_resource type="PackedScene" uid="uid://cc3ina3bhtfsr" path="res://scenes/plank.tscn" id="2_bm2c4"]
+[ext_resource type="PackedScene" uid="uid://cwqxy0aurxass" path="res://scenes/block.tscn" id="2_ie7k3"]
+[ext_resource type="PackedScene" uid="uid://cjae0oqefwt6l" path="res://scenes/button.tscn" id="3_oogc7"]
+[ext_resource type="PackedScene" uid="uid://cygqg3q1nqirt" path="res://scenes/door.tscn" id="3_qyeqj"]
+[ext_resource type="PackedScene" uid="uid://dmxoki30j07hd" path="res://scenes/switch.tscn" id="4_uxcul"]
+
+[sub_resource type="Curve2D" id="Curve2D_qyeqj"]
+bake_interval = 20.0
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, -480, 0, 0, 0, 0, 0, 1024, 0)
+}
+point_count = 2
+
+[node name="root" unique_id=1554296210 instance=ExtResource("1_gbl8d")]
+
+[node name="Block" parent="Blocks" parent_id_path=PackedInt32Array(1207696159) index="0" unique_id=1674181608 instance=ExtResource("2_ie7k3")]
+position = Vector2(-377, -402)
+
+[node name="Plank" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="0" unique_id=752534717 instance=ExtResource("2_bm2c4")]
+position = Vector2(-256, -256)
+scale = Vector2(1, 2)
+
+[node name="Plank2" parent="Planks" parent_id_path=PackedInt32Array(674385804) index="1" unique_id=543337333 instance=ExtResource("2_bm2c4")]
+position = Vector2(-368, -528)
+rotation = 1.5707964
+
+[node name="Switch" parent="Switches" parent_id_path=PackedInt32Array(1250726405) index="0" unique_id=1597927509 node_paths=PackedStringArray("targets") instance=ExtResource("4_uxcul")]
+position = Vector2(-140, -70)
+targets = [NodePath("../../Doors/Door")]
+single = true
+
+[node name="Button" parent="Buttons" parent_id_path=PackedInt32Array(682838384) index="0" unique_id=1985124309 node_paths=PackedStringArray("targets") instance=ExtResource("3_oogc7")]
+position = Vector2(-370, -70)
+targets = [NodePath("../../Doors/Door")]
+
+[node name="Door" parent="Doors" parent_id_path=PackedInt32Array(1592688755) index="0" unique_id=1996749508 instance=ExtResource("3_qyeqj")]
+position = Vector2(-528, -317)
+rotation = -1.5707964
+direction = "LEFT"
+
+[node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
+curve = SubResource("Curve2D_qyeqj")
+
+[node name="Label" parent="." index="12" unique_id=1522990720]
+offset_left = -187.0
+offset_top = -259.0
+offset_right = 688.0
+offset_bottom = -171.0
+text = "Level 12: Block party"
+
+[editable path="Terrain"]
