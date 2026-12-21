@@ -107,4 +107,4 @@ func _watch():
 	if watchedCurve.bake_interval != 20:
 		watchedCurve.bake_interval = 20
 	if not watchedCurve.changed.is_connected(_rebuild):
-		watchedCurve.changed.is_connected(_rebuild)
+		watchedCurve.changed.connect(_rebuild)

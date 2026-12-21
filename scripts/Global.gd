@@ -1,7 +1,7 @@
 extends Node
 
 var levels = "res://levels/level"
-var total = 15
+var total = DirAccess.get_files_at("res://levels").size()
 var current = 0
 
 func next():
