@@ -1,12 +1,14 @@
 extends RigidBody2D
 
+@export var force = 2500.0
+
 var broken = false
 
 func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 	if not broken:
 		for i in state.get_contact_count():
 			var collider = state.get_contact_collider_object(i)
-			if collider and collider.is_in_group("nut") and state.get_contact_impulse(i).length() > 2000.0:
+			if collider and collider.is_in_group("nut") and state.get_contact_impulse(i).length() > force:
 				_break()
 				break
 

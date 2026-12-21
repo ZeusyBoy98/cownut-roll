@@ -84,4 +84,6 @@ offset_bottom = -168.0
 text = "Level 0: Nothing, Zilch, Nada"
 label_settings = SubResource("LabelSettings_mx8sn")
 
+[node name="Hints" type="Node" parent="." unique_id=1615667171]
+
 [editable path="Terrain"]
