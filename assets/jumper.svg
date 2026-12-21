@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="128" viewBox="0 0 256 128">
+  <title>Artboard 1</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <ellipse cx="128" cy="128" rx="128" ry="43.193" fill="#fcee21"/>
+    <line x1="65.5" y1="59.656" x2="65.5" y2="74.199" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="89.5" y1="58.369" x2="89.5" y2="69.544" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="130.5" y1="63.956" x2="130.5" y2="74.199" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="165.5" y1="59.656" x2="165.5" y2="66.927" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="212.5" y1="71.282" x2="212.5" y2="84.807" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="235.5" y1="79.831" x2="235.5" y2="90.267" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="35.5" y1="69.078" x2="35.5" y2="78.044" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="20.5" y1="74.199" x2="20.5" y2="84.807" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+    <line x1="189.5" y1="66.927" x2="189.5" y2="74.199" fill="#fcee21" stroke="#fcee21" stroke-miterlimit="10"/>
+  </g>
+</svg>

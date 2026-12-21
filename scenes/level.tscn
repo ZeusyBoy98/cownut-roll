@@ -38,6 +38,8 @@ script = ExtResource("1_w8frs")
 
 [node name="Jumpers" type="Node" parent="." unique_id=2090247592]
 
+[node name="Cracked" type="Node" parent="." unique_id=76004428]
+
 [node name="Nut" parent="." unique_id=213392324 instance=ExtResource("1_2q6dc")]
 z_index = 1
 position = Vector2(0, -256)

@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://cghiwvfmtoptf"]
+
+[ext_resource type="Script" uid="uid://862o2dt2n87j" path="res://scripts/cracked.gd" id="1_2u5ro"]
+[ext_resource type="Texture2D" uid="uid://cokq0h0a6b0hi" path="res://assets/cracked.svg" id="1_h8xpc"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_bneb3"]
+rough = true
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2u5ro"]
+size = Vector2(256, 64)
+
+[node name="Cracked" type="RigidBody2D" unique_id=902119451]
+mass = 100.0
+physics_material_override = SubResource("PhysicsMaterial_bneb3")
+freeze = true
+freeze_mode = 1
+contact_monitor = true
+max_contacts_reported = 10
+script = ExtResource("1_2u5ro")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=35168232]
+scale = Vector2(1, 0.5)
+texture = ExtResource("1_h8xpc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1713688639]
+shape = SubResource("RectangleShape2D_2u5ro")

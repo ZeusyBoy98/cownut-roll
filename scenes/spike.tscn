@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bgg74fyr8i2aq"]
 
 [ext_resource type="Script" uid="uid://d108eud7kgugu" path="res://scripts/spike.gd" id="1_7a7y0"]
-[ext_resource type="Texture2D" uid="uid://cjw3sgxrev3dl" path="res://icon.svg" id="1_ljd5v"]
+[ext_resource type="Texture2D" uid="uid://drruh44sqwayf" path="res://assets/spike.svg" id="2_7a7y0"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7a7y0"]
 size = Vector2(64, 64)
@@ -10,8 +10,8 @@ size = Vector2(64, 64)
 script = ExtResource("1_7a7y0")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1419835740]
-scale = Vector2(0.5, 0.5)
-texture = ExtResource("1_ljd5v")
+position = Vector2(-9.536743e-07, -9.536743e-07)
+texture = ExtResource("2_7a7y0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=52918378]
 shape = SubResource("RectangleShape2D_7a7y0")
