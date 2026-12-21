@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dsfn1tjnl2eua"]
+
+[ext_resource type="Script" uid="uid://b4e68xsqwg1da" path="res://scripts/select_button.gd" id="1_cd71k"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o5qli"]
+bg_color = Color(0.61378515, 0.49985784, 1, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[node name="Button" type="Button" unique_id=766134344]
+offset_right = 128.0
+offset_bottom = 128.0
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_o5qli")
+text = "1"
+script = ExtResource("1_cd71k")

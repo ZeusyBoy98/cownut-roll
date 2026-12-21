@@ -21,6 +21,9 @@ size = Vector2(20, 4096)
 [sub_resource type="LabelSettings" id="LabelSettings_mx8sn"]
 font_size = 64
 
+[sub_resource type="LabelSettings" id="LabelSettings_ppgk2"]
+font_size = 64
+
 [node name="root" type="Node2D" unique_id=1554296210]
 script = ExtResource("1_w8frs")
 
@@ -78,7 +81,7 @@ position = Vector2(11810, 1753)
 [node name="Start" type="Marker2D" parent="." unique_id=1917430575]
 position = Vector2(0, -256)
 
-[node name="Label" type="Label" parent="." unique_id=1522990720]
+[node name="Name" type="Label" parent="." unique_id=1522990720]
 offset_left = -256.0
 offset_top = -256.0
 offset_right = 619.0
@@ -87,5 +90,55 @@ text = "Level 0: Nothing, Zilch, Nada"
 label_settings = SubResource("LabelSettings_mx8sn")
 
 [node name="Hints" type="Node" parent="." unique_id=1615667171]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1806619556]
+process_mode = 3
+
+[node name="Pause" type="Panel" parent="CanvasLayer" unique_id=597589252]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Pause" unique_id=976662717]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 512
+theme_override_constants/margin_right = 512
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Pause/MarginContainer" unique_id=920996610]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="Title" type="Label" parent="CanvasLayer/Pause/MarginContainer/VBoxContainer" unique_id=1903168231]
+layout_mode = 2
+text = "Paused"
+label_settings = SubResource("LabelSettings_ppgk2")
+horizontal_alignment = 1
+
+[node name="Resume" type="Button" parent="CanvasLayer/Pause/MarginContainer/VBoxContainer" unique_id=676727782]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Resume"
+
+[node name="Restart" type="Button" parent="CanvasLayer/Pause/MarginContainer/VBoxContainer" unique_id=613766635]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Restart"
+
+[node name="Menu" type="Button" parent="CanvasLayer/Pause/MarginContainer/VBoxContainer" unique_id=1065926540]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Main Menu"
+
+[connection signal="pressed" from="CanvasLayer/Pause/MarginContainer/VBoxContainer/Resume" to="." method="_on_resume_pressed"]
+[connection signal="pressed" from="CanvasLayer/Pause/MarginContainer/VBoxContainer/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="CanvasLayer/Pause/MarginContainer/VBoxContainer/Menu" to="." method="_on_menu_pressed"]
 
 [editable path="Terrain"]
