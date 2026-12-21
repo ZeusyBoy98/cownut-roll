@@ -17,6 +17,8 @@ func _ready() -> void:
 		transform = Transform2D(deg_to_rad(_target_rotation()), _target_position())
 
 func toggle() -> void:
+	if not is_inside_tree():
+		return
 	_wake()
 	open = not open
 	if tween:
