@@ -3,6 +3,8 @@ signal reached
 
 @onready var sprite = $Sprite2D
 
+@export var barrierEnabled = true
+
 var base = 0
 var movement = 0
 
@@ -14,6 +16,9 @@ func _ready() -> void:
 	)
 	
 	base = sprite.position.y
+	
+	if not barrierEnabled:
+		$Barrier.queue_free()
 
 func _process(delta: float) -> void:
 	movement += delta * 4

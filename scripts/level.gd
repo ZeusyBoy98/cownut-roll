@@ -12,7 +12,8 @@ func _ready() -> void:
 
 func _process(_delta: float) -> void:
 	barrier.global_position.y = nut.global_position.y
-	endBarrier.global_position.y = nut.global_position.y
+	if carrot.barrierEnabled:
+		endBarrier.global_position.y = nut.global_position.y
 	
 	if Input.is_action_just_pressed("restart"):
 		get_tree().reload_current_scene.call_deferred()
