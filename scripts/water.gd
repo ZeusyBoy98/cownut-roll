@@ -1,17 +1,18 @@
 extends Area2D
 
-@onready var nut = $"../../Nut"
-
-var floating = false
+var floating = []
 
 func _physics_process(_delta: float) -> void:
-	if floating:
-		nut.apply_central_force((Vector2.UP * nut.currentScale * 1000) if nut.currentScale > 1.0 else (Vector2.UP * nut.currentScale * nut.currentScale * 1000))
+	for body in floating:
+		if body.is_in_group("nut"):
+			body.apply_central_force((Vector2.UP * body.currentScale * 1000) if body.currentScale > 1.0 else (Vector2.UP * body.currentScale * body.currentScale * 1000))
+		else:
+			body.apply_central_force(Vector2.UP * 1000)
 
 func _on_body_entered(body: Node2D) -> void:
-	if body.is_in_group("nut"):
-		floating = true
+	if body.is_in_group("nut") or body.is_in_group("block"):
+		floating.append(body)
 
 func _on_body_exited(body: Node2D) -> void:
-	if body.is_in_group("nut"):
-		floating = false
+	if body.is_in_group("nut") or body.is_in_group("block"):
+		floating.erase(body)
