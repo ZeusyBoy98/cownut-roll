@@ -168,6 +168,6 @@ polygon = PackedVector2Array(-472, -7.5, 508.85938, -7.5, 525.26953, -5.336877, 
 position = Vector2(3976, 3194)
 
 [node name="Label" parent="." index="13" unique_id=1522990720]
-text = "Level 13: Get crackin'"
+text = "Level 13: Lets get crackin'"
 
 [editable path="Terrain"]
