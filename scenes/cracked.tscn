@@ -10,7 +10,7 @@ rough = true
 size = Vector2(256, 64)
 
 [node name="Cracked" type="RigidBody2D" unique_id=902119451]
-mass = 100.0
+z_index = 1
 physics_material_override = SubResource("PhysicsMaterial_bneb3")
 freeze = true
 freeze_mode = 1
