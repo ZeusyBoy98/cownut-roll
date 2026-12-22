@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://3e2i7aihguuc"]
+
+[ext_resource type="Texture2D" uid="uid://dbjse3rkkvqxs" path="res://assets/crumbler.svg" id="1_2ggit"]
+[ext_resource type="Script" uid="uid://cawnv80gpioxy" path="res://scripts/crumbler.gd" id="1_mkw5m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mkw5m"]
+size = Vector2(256, 64)
+
+[node name="Crumbler" type="AnimatableBody2D" unique_id=86400534]
+script = ExtResource("1_mkw5m")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=34899049]
+texture = ExtResource("1_2ggit")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1527824193]
+shape = SubResource("RectangleShape2D_mkw5m")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=216231773]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1615717844]
+shape = SubResource("RectangleShape2D_mkw5m")
+
+[connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
