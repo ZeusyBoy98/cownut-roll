@@ -105,9 +105,6 @@ polygon = PackedVector2Array(-472, -7.5, 3069.8105, -7.5, 3083.686, -6.5317616, 
 [node name="Carrot" parent="." index="16" unique_id=1781023108]
 position = Vector2(8328, -134)
 
-[node name="Start" parent="." index="17" unique_id=1917430575]
-position = Vector2(4413, -498)
-
 [node name="Name" parent="." index="18" unique_id=1522990720]
 text = "Level 24: Heavy lifting"
 
