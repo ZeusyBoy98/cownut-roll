@@ -14,7 +14,7 @@ func next():
 	if current < total:
 		loadLevel(current + 1)
 	else:
-		print("you win")
+		get_tree().change_scene.to_file.call_deferred("res://scenes/win.tscn")
 
 func loadLevel(number: int):
 	current = number - 1

@@ -762,8 +762,8 @@ barrierEnabled = false
 [node name="Start" parent="." index="13" unique_id=1917430575]
 position = Vector2(2532, -174)
 
-[node name="Label" parent="." index="14" unique_id=1522990720]
-text = "Level 17: Ice ice baby"
+[node name="Name" parent="." index="14" unique_id=1522990720]
+text = "Level 17: Slip n' slide"
 
 [node name="Jumper" parent="." index="16" unique_id=498800414 instance=ExtResource("4_4pcx1")]
 position = Vector2(3070, -1117)

@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://ch6tdf7dnf604"]
+
+[ext_resource type="Script" uid="uid://l5dfft0vjm0v" path="res://scripts/win.gd" id="1_r4oei"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kjsl6"]
+bg_color = Color(0.6093076, 0.5021279, 1, 1)
+
+[sub_resource type="LabelSettings" id="LabelSettings_ppgk2"]
+font_size = 64
+
+[node name="Win" type="Panel" unique_id=1910242403]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_kjsl6")
+script = ExtResource("1_r4oei")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1654301753]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 512
+theme_override_constants/margin_right = 512
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=500343646]
+layout_mode = 2
+theme_override_constants/separation = 64
+
+[node name="Title" type="Label" parent="MarginContainer/VBoxContainer" unique_id=1532607853]
+layout_mode = 2
+text = "You win!"
+label_settings = SubResource("LabelSettings_ppgk2")
+horizontal_alignment = 1
+
+[node name="Restart" type="Button" parent="MarginContainer/VBoxContainer" unique_id=561275211]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Restart"
+
+[node name="Menu" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1398526928]
+layout_mode = 2
+theme_override_font_sizes/font_size = 48
+text = "Main Menu"
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Menu" to="." method="_on_menu_pressed"]
