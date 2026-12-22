@@ -46,17 +46,15 @@ scale = Vector2(64, 30)
 position = Vector2(8719, 480)
 scale = Vector2(160, 30)
 
-[node name="Ice" type="Node" parent="." index="9" unique_id=21500962]
-
-[node name="Ice" parent="Ice" index="0" unique_id=1157970408 instance=ExtResource("2_co8y4")]
+[node name="Ice" parent="Ice" parent_id_path=PackedInt32Array(1911251748) index="0" unique_id=1701838110 instance=ExtResource("2_co8y4")]
 position = Vector2(1800, 10)
 scale = Vector2(1, 10)
 
-[node name="Ice2" parent="Ice" index="1" unique_id=998515423 instance=ExtResource("2_co8y4")]
+[node name="Ice2" parent="Ice" parent_id_path=PackedInt32Array(1911251748) index="1" unique_id=804628264 instance=ExtResource("2_co8y4")]
 position = Vector2(4623, 10)
 scale = Vector2(1, 8)
 
-[node name="Ice3" parent="Ice" index="2" unique_id=1614160867 instance=ExtResource("2_co8y4")]
+[node name="Ice3" parent="Ice" parent_id_path=PackedInt32Array(1911251748) index="2" unique_id=702078691 instance=ExtResource("2_co8y4")]
 position = Vector2(8719, 10)
 scale = Vector2(1, 20)
 
@@ -78,93 +76,93 @@ position = Vector2(11810, -295)
 [node name="Name" parent="." index="15" unique_id=1522990720]
 text = "Level 19: Ice ice baby"
 
-[node name="Plank" parent="." index="18" unique_id=1265719634 instance=ExtResource("2_q6ydw")]
+[node name="Plank" parent="." index="17" unique_id=1265719634 instance=ExtResource("2_q6ydw")]
 position = Vector2(5831, -566)
 rotation = -0.7853982
 scale = Vector2(1, 3)
 
-[node name="Spike" parent="." index="19" unique_id=155358041 instance=ExtResource("4_p12sf")]
+[node name="Spike" parent="." index="18" unique_id=155358041 instance=ExtResource("4_p12sf")]
 position = Vector2(6643, -38)
 
-[node name="Spike2" parent="." index="20" unique_id=1427283601 instance=ExtResource("4_p12sf")]
+[node name="Spike2" parent="." index="19" unique_id=1427283601 instance=ExtResource("4_p12sf")]
 position = Vector2(6707, -38)
 
-[node name="Spike3" parent="." index="21" unique_id=437885597 instance=ExtResource("4_p12sf")]
+[node name="Spike3" parent="." index="20" unique_id=437885597 instance=ExtResource("4_p12sf")]
 position = Vector2(6771, -38)
 
-[node name="Spike4" parent="." index="22" unique_id=25437386 instance=ExtResource("4_p12sf")]
+[node name="Spike4" parent="." index="21" unique_id=25437386 instance=ExtResource("4_p12sf")]
 position = Vector2(6835, -38)
 
-[node name="Spike5" parent="." index="23" unique_id=2068581277 instance=ExtResource("4_p12sf")]
+[node name="Spike5" parent="." index="22" unique_id=2068581277 instance=ExtResource("4_p12sf")]
 position = Vector2(6899, -38)
 
-[node name="Spike6" parent="." index="24" unique_id=418061403 instance=ExtResource("4_p12sf")]
+[node name="Spike6" parent="." index="23" unique_id=418061403 instance=ExtResource("4_p12sf")]
 position = Vector2(6963, -38)
 
-[node name="Spike7" parent="." index="25" unique_id=1786419017 instance=ExtResource("4_p12sf")]
+[node name="Spike7" parent="." index="24" unique_id=1786419017 instance=ExtResource("4_p12sf")]
 position = Vector2(7027, -38)
 
-[node name="Spike8" parent="." index="26" unique_id=1882153274 instance=ExtResource("4_p12sf")]
+[node name="Spike8" parent="." index="25" unique_id=1882153274 instance=ExtResource("4_p12sf")]
 position = Vector2(8061, -38)
 
-[node name="Spike9" parent="." index="27" unique_id=1602638643 instance=ExtResource("4_p12sf")]
+[node name="Spike9" parent="." index="26" unique_id=1602638643 instance=ExtResource("4_p12sf")]
 position = Vector2(8125, -38)
 
-[node name="Spike10" parent="." index="28" unique_id=2101452306 instance=ExtResource("4_p12sf")]
+[node name="Spike10" parent="." index="27" unique_id=2101452306 instance=ExtResource("4_p12sf")]
 position = Vector2(8189, -38)
 
-[node name="Spike11" parent="." index="29" unique_id=521822440 instance=ExtResource("4_p12sf")]
+[node name="Spike11" parent="." index="28" unique_id=521822440 instance=ExtResource("4_p12sf")]
 position = Vector2(8253, -38)
 
-[node name="Spike12" parent="." index="30" unique_id=804130607 instance=ExtResource("4_p12sf")]
+[node name="Spike12" parent="." index="29" unique_id=804130607 instance=ExtResource("4_p12sf")]
 position = Vector2(8317, -38)
 
-[node name="Spike13" parent="." index="31" unique_id=686487210 instance=ExtResource("4_p12sf")]
+[node name="Spike13" parent="." index="30" unique_id=686487210 instance=ExtResource("4_p12sf")]
 position = Vector2(8381, -38)
 
-[node name="Spike14" parent="." index="32" unique_id=862431495 instance=ExtResource("4_p12sf")]
+[node name="Spike14" parent="." index="31" unique_id=862431495 instance=ExtResource("4_p12sf")]
 position = Vector2(8445, -38)
 
-[node name="Spike15" parent="." index="33" unique_id=1731255445 instance=ExtResource("4_p12sf")]
+[node name="Spike15" parent="." index="32" unique_id=1731255445 instance=ExtResource("4_p12sf")]
 position = Vector2(9767, -38)
 
-[node name="Spike16" parent="." index="34" unique_id=2022515531 instance=ExtResource("4_p12sf")]
+[node name="Spike16" parent="." index="33" unique_id=2022515531 instance=ExtResource("4_p12sf")]
 position = Vector2(9831, -38)
 
-[node name="Spike17" parent="." index="35" unique_id=1050076287 instance=ExtResource("4_p12sf")]
+[node name="Spike17" parent="." index="34" unique_id=1050076287 instance=ExtResource("4_p12sf")]
 position = Vector2(9895, -38)
 
-[node name="Spike18" parent="." index="36" unique_id=1906309973 instance=ExtResource("4_p12sf")]
+[node name="Spike18" parent="." index="35" unique_id=1906309973 instance=ExtResource("4_p12sf")]
 position = Vector2(9959, -38)
 
-[node name="Spike19" parent="." index="37" unique_id=228165946 instance=ExtResource("4_p12sf")]
+[node name="Spike19" parent="." index="36" unique_id=228165946 instance=ExtResource("4_p12sf")]
 position = Vector2(10023, -38)
 
-[node name="Spike20" parent="." index="38" unique_id=2140369060 instance=ExtResource("4_p12sf")]
+[node name="Spike20" parent="." index="37" unique_id=2140369060 instance=ExtResource("4_p12sf")]
 position = Vector2(10087, -38)
 
-[node name="Spike21" parent="." index="39" unique_id=152446881 instance=ExtResource("4_p12sf")]
+[node name="Spike21" parent="." index="38" unique_id=152446881 instance=ExtResource("4_p12sf")]
 position = Vector2(10151, -38)
 
-[node name="Spike22" parent="." index="40" unique_id=2116835770 instance=ExtResource("4_p12sf")]
+[node name="Spike22" parent="." index="39" unique_id=2116835770 instance=ExtResource("4_p12sf")]
 position = Vector2(10215, -38)
 
-[node name="Spike23" parent="." index="41" unique_id=1904371489 instance=ExtResource("4_p12sf")]
+[node name="Spike23" parent="." index="40" unique_id=1904371489 instance=ExtResource("4_p12sf")]
 position = Vector2(10279, -38)
 
-[node name="Spike24" parent="." index="42" unique_id=674496929 instance=ExtResource("4_p12sf")]
+[node name="Spike24" parent="." index="41" unique_id=674496929 instance=ExtResource("4_p12sf")]
 position = Vector2(10343, -38)
 
-[node name="Spike25" parent="." index="43" unique_id=1946203970 instance=ExtResource("4_p12sf")]
+[node name="Spike25" parent="." index="42" unique_id=1946203970 instance=ExtResource("4_p12sf")]
 position = Vector2(10407, -38)
 
-[node name="Spike26" parent="." index="44" unique_id=1337351598 instance=ExtResource("4_p12sf")]
+[node name="Spike26" parent="." index="43" unique_id=1337351598 instance=ExtResource("4_p12sf")]
 position = Vector2(10471, -38)
 
-[node name="Spike27" parent="." index="45" unique_id=731546984 instance=ExtResource("4_p12sf")]
+[node name="Spike27" parent="." index="44" unique_id=731546984 instance=ExtResource("4_p12sf")]
 position = Vector2(10535, -38)
 
-[node name="Spike28" parent="." index="46" unique_id=499279406 instance=ExtResource("4_p12sf")]
+[node name="Spike28" parent="." index="45" unique_id=499279406 instance=ExtResource("4_p12sf")]
 position = Vector2(10599, -38)
 
 [editable path="Terrain"]
