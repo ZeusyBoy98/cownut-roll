@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dxoil2sihbo3o"]
+
+[ext_resource type="Script" uid="uid://dfxms8hlttvtp" path="res://scripts/size_button.gd" id="1_2hoyj"]
+[ext_resource type="Texture2D" uid="uid://exexl6atrchq" path="res://assets/sizebutton.svg" id="2_2hoyj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_e08h5"]
+size = Vector2(127.5, 57)
+
+[node name="SizeButton" type="Area2D" unique_id=1597927509]
+script = ExtResource("1_2hoyj")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=217953028]
+position = Vector2(0.25, 35.5)
+shape = SubResource("RectangleShape2D_e08h5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1755397833]
+texture = ExtResource("2_2hoyj")
+
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bbavf8wy1yp3s"]
 
-[ext_resource type="Script" uid="uid://bayq65rd0ns1p" path="res://scripts/moover.gd" id="1_a2oaw"]
+[ext_resource type="Script" uid="uid://bayq65rd0ns1p" path="res://scripts/mover.gd" id="1_a2oaw"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_42buf"]
 
