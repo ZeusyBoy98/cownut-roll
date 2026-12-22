@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://bbavf8wy1yp3s"]
+
+[ext_resource type="Script" uid="uid://bayq65rd0ns1p" path="res://scripts/moover.gd" id="1_a2oaw"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_42buf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_o7vf8"]
+size = Vector2(32, 128)
+
+[node name="Mover" type="AnimatableBody2D" unique_id=1528629403]
+physics_material_override = SubResource("PhysicsMaterial_42buf")
+script = ExtResource("1_a2oaw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=21599021]
+position = Vector2(0, -1.3987644e-06)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_o7vf8")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=2009670542]
+rotation = 1.5707964
+color = Color(0.41164395, 0.0012103921, 0.60047054, 1)
+polygon = PackedVector2Array(16, 64, 16, -64, -16, -64, -16, 64)
