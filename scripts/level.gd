@@ -20,10 +20,6 @@ func _process(_delta: float) -> void:
 	
 	if Input.is_action_just_pressed("restart"):
 		get_tree().reload_current_scene.call_deferred()
-	
-	if Input.is_action_just_pressed("ui_cancel"):
-		get_tree().paused = true
-		pauseMenu.show()
 
 func _on_resume_pressed() -> void:
 	get_tree().paused = false
