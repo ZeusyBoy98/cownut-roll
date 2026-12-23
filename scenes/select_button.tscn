@@ -16,3 +16,14 @@ theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBoxFlat_o5qli")
 text = "1"
 script = ExtResource("1_cd71k")
+
+[node name="Best" type="Label" parent="." unique_id=89777413]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -23.0
+grow_horizontal = 2
+grow_vertical = 0
+horizontal_alignment = 1

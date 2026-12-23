@@ -22,6 +22,9 @@ size = Vector2(20, 4096)
 [sub_resource type="LabelSettings" id="LabelSettings_mx8sn"]
 font_size = 64
 
+[sub_resource type="LabelSettings" id="LabelSettings_2r41h"]
+font_size = 48
+
 [sub_resource type="LabelSettings" id="LabelSettings_ppgk2"]
 font_size = 64
 
@@ -103,6 +106,14 @@ label_settings = SubResource("LabelSettings_mx8sn")
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1806619556]
 process_mode = 3
 script = ExtResource("5_ppgk2")
+
+[node name="Timer" type="Label" parent="CanvasLayer" unique_id=454422666]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 23.0
+grow_horizontal = 2
+label_settings = SubResource("LabelSettings_2r41h")
+horizontal_alignment = 1
 
 [node name="Pause" type="Panel" parent="CanvasLayer" unique_id=597589252]
 visible = false

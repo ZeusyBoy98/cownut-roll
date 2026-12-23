@@ -24,6 +24,7 @@ bg_color = Color(0, 0, 0, 0.5882353)
 corner_radius_top_left = 8
 corner_radius_top_right = 8
 corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
 expand_margin_left = 32.0
 expand_margin_right = 32.0
 
@@ -118,7 +119,7 @@ size_flags_vertical = 3
 layout_mode = 2
 theme_override_constants/h_separation = 32
 theme_override_constants/v_separation = 32
-columns = 6
+columns = 9
 
 [node name="Back" type="Button" parent="Select/MarginContainer/VBoxContainer" unique_id=189751770]
 layout_mode = 2
