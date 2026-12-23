@@ -13,5 +13,6 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 				break
 
 func _break():
+	Sfx.play("break")
 	await get_tree().create_timer(0.05, false).timeout
 	queue_free()

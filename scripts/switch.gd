@@ -25,6 +25,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		if not used or not single:
 			used = true
 			$Sprite2D.flip_h = not $Sprite2D.flip_h
+			Sfx.play("clicl")
 			toggled.emit()
 			for target in targets:
 				if target.has_method("toggle"):

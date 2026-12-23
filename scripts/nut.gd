@@ -42,11 +42,13 @@ func _physics_process(delta: float) -> void:
 		var gravity = ProjectSettings.get_setting("physics/2d/default_gravity") * gravity_scale
 		var height = jumpHeights * (radius * 2) * currentScale
 		apply_central_impulse(Vector2.UP * mass * sqrt(2 * gravity * height))
+		Sfx.play("jump")
 		groundTimer = 0
 	
 	if Input.is_action_just_pressed("down") and not grounded and not smashCooldown:
 		smashCooldown = true
 		apply_central_impulse(Vector2.DOWN * 2500)
+		Sfx.play("smash")
 	
 	if grounded:
 		smashCooldown = false

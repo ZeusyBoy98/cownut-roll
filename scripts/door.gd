@@ -20,6 +20,7 @@ func toggle() -> void:
 	if not is_inside_tree():
 		return
 	_wake()
+	Sfx.play("door")
 	open = not open
 	if tween:
 		tween.kill()
