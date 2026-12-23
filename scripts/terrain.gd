@@ -15,6 +15,11 @@ func _ready() -> void:
 	_watch()
 	_rebuild()
 
+func _process(_delta: float) -> void:
+	if Engine.is_editor_hint() and (path.curve != watchedCurve or path.transform != watchedTransform):
+		_watch()
+		_rebuild()
+
 func _rebuild() -> void:
 	if path.curve == null:
 		return
@@ -47,10 +52,6 @@ func _rebuild() -> void:
 	polygon.append(Vector2(surface[0].x, bottom))
 	$Polygon2D.polygon = polygon
 	$CollisionPolygon2D.polygon = polygon
-	
-	if Engine.is_editor_hint() and (path.curve != watchedCurve or path.transform != watchedTransform):
-		_watch()
-		_rebuild()
 
 func _simplify(points: PackedVector2Array, tolerance: float) -> PackedVector2Array:
 	var keep = []

@@ -15,5 +15,3 @@ shape = SubResource("RectangleShape2D_e08h5")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1755397833]
 texture = ExtResource("2_2hoyj")
-
-[connection signal="body_exited" from="." to="." method="_on_body_exited"]

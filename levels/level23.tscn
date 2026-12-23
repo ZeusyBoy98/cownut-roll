@@ -693,13 +693,10 @@ polygon = PackedVector2Array(-472, -7.5, 12296, -7.5, 12296, 992.5, -472, 992.5)
 [node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
 polygon = PackedVector2Array(-472, -7.5, 12296, -7.5, 12296, 992.5, -472, 992.5)
 
-[node name="Carrot" parent="." index="15" unique_id=1781023108]
+[node name="Carrot" parent="." index="16" unique_id=1781023108]
 position = Vector2(11803, -789)
 
-[node name="Start" parent="." index="16" unique_id=1917430575]
-position = Vector2(7985, -914)
-
-[node name="Name" parent="." index="17" unique_id=1522990720]
+[node name="Name" parent="." index="18" unique_id=1522990720]
 text = "Level 23: Crumbling blocks"
 
 [editable path="Terrain"]

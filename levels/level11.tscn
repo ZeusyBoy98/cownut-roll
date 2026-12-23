@@ -613,10 +613,10 @@ polygon = PackedVector2Array(-472, -7.5, 11690, -7.5, 11690, 992.5, -472, 992.5)
 [node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
 polygon = PackedVector2Array(-472, -7.5, 11690, -7.5, 11690, 992.5, -472, 992.5)
 
-[node name="Carrot" parent="." index="10" unique_id=1781023108]
+[node name="Carrot" parent="." index="16" unique_id=1781023108]
 position = Vector2(11810, -128)
 
-[node name="Label" parent="." index="12" unique_id=1522990720]
+[node name="Name" parent="." index="18" unique_id=1522990720]
 text = "Level 11: Whiplash"
 
 [editable path="Terrain"]

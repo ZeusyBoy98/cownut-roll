@@ -364,10 +364,10 @@ polygon = PackedVector2Array(-472, -7.5, 2.609375, -7.5, 13.471529, -5.1295586, 
 [node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
 polygon = PackedVector2Array(-472, -7.5, 2.609375, -7.5, 13.471529, -5.1295586, 15.5, 5.75, 15.5, 504.114, 4091.55, 121.63431, 4097.4473, 124.351295, 4096.5, 108, 4096.5, 20, 4097.428, -3.6143906, 4115, -7.5, 4360, -7.5, 4360, 1504.114, -472, 1504.114)
 
-[node name="Carrot" parent="." index="12" unique_id=1781023108]
+[node name="Carrot" parent="." index="16" unique_id=1781023108]
 position = Vector2(4488, -134)
 
-[node name="Label" parent="." index="14" unique_id=1522990720]
+[node name="Name" parent="." index="18" unique_id=1522990720]
 offset_left = -407.0
 offset_top = -254.0
 offset_right = 468.0

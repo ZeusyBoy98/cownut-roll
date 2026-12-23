@@ -755,17 +755,14 @@ polygon = PackedVector2Array()
 [node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
 polygon = PackedVector2Array()
 
-[node name="Carrot" parent="." index="12" unique_id=1781023108]
+[node name="Jumper" parent="." index="16" unique_id=498800414 instance=ExtResource("4_4pcx1")]
+position = Vector2(3070, -1117)
+
+[node name="Carrot" parent="." index="17" unique_id=1781023108]
 position = Vector2(3151, -1742)
 barrierEnabled = false
 
-[node name="Start" parent="." index="13" unique_id=1917430575]
-position = Vector2(2532, -174)
-
-[node name="Name" parent="." index="14" unique_id=1522990720]
+[node name="Name" parent="." index="19" unique_id=1522990720]
 text = "Level 17: Slip n' slide"
-
-[node name="Jumper" parent="." index="16" unique_id=498800414 instance=ExtResource("4_4pcx1")]
-position = Vector2(3070, -1117)
 
 [editable path="Terrain"]

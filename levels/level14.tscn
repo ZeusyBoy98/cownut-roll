@@ -6,15 +6,15 @@
 [ext_resource type="PackedScene" uid="uid://cwutsxtjpy7ka" path="res://scenes/jumper.tscn" id="3_ns7dn"]
 [ext_resource type="Texture2D" uid="uid://5ed40eeamvhn" path="res://assets/hints/keyboard_shift.png" id="5_jihs6"]
 
+[sub_resource type="LabelSettings" id="LabelSettings_jihs6"]
+font_size = 128
+
 [sub_resource type="Curve2D" id="Curve2D_8jhno"]
 bake_interval = 20.0
 _data = {
 "points": PackedVector2Array(0, 0, 0, 0, -480, 0, 0, 0, 0, 0, 1024, 0)
 }
 point_count = 2
-
-[sub_resource type="LabelSettings" id="LabelSettings_jihs6"]
-font_size = 128
 
 [node name="root" unique_id=1554296210 instance=ExtResource("1_7xetk")]
 
@@ -81,24 +81,6 @@ position = Vector2(1156, 147.5)
 scale = Vector2(1, 5)
 force = 5300.0
 
-[node name="Line2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="0" unique_id=195301854]
-points = PackedVector2Array(-472, 0, -455.10938, 0, -445.89526, 0, -434.82227, 0, -421.95923, 0, -407.375, 0, -391.13843, 0, -373.31836, 0, -353.98364, 0, -343.76984, 0, -333.20313, 0, -322.2922, 0, -311.04565, 0, -299.47208, 0, -287.58008, 0, -275.37827, 0, -262.87524, 0, -250.07962, 0, -237, 0, -223.64499, 0, -210.0232, 0, -196.14322, 0, -182.01367, 0, -167.64316, 0, -153.04028, 0, -138.21365, 0, -123.171875, 0, -107.92355, 0, -92.477295, 0, -76.841705, 0, -61.02539, 0, -45.036957, 0, -28.88501, 0, -12.5781555, 0, 3.875, 0, 20.46585, 0, 37.18579, 0, 54.026215, 0, 70.978516, 0, 88.03409, 0, 105.184326, 0, 122.42062, 0, 139.73438, 0, 157.11697, 0, 174.55981, 0, 192.05429, 0, 209.5918, 0, 227.16373, 0, 244.76147, 0, 262.37643, 0, 280, 0, 297.62357, 0, 315.23853, 0, 332.83627, 0, 350.4082, 0, 367.9457, 0, 385.4402, 0, 402.88303, 0, 420.26563, 0, 437.57938, 0, 454.81567, 0, 471.9659, 0, 489.02148, 0, 505.9738, 0, 522.8142, 0, 539.5342, 0, 556.125, 0, 572.5781, 0, 588.885, 0, 605.037, 0, 621.0254, 0, 636.8417, 0, 652.4773, 0, 667.9236, 0, 683.1719, 0, 698.2136, 0, 713.0403, 0, 727.6432, 0, 742.0137, 0, 756.1432, 0, 770.0232, 0, 783.645, 0, 797, 0, 810.0796, 0, 822.87524, 0, 835.3783, 0, 847.5801, 0, 859.47205, 0, 871.04565, 0, 882.29224, 0, 893.2031, 0, 903.7698, 0, 913.98364, 0, 933.31836, 0, 951.1384, 0, 967.375, 0, 981.9592, 0, 994.82227, 0, 1005.89526, 0, 1015.1094, 0, 1032, 0)
-
-[node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
-curve = SubResource("Curve2D_8jhno")
-
-[node name="Polygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="2" unique_id=1432980141]
-polygon = PackedVector2Array(-472, -7.5, 1032, -7.5, 1032, 992.5, -472, 992.5)
-
-[node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
-polygon = PackedVector2Array(-472, -7.5, 1032, -7.5, 1032, 992.5, -472, 992.5)
-
-[node name="Carrot" parent="." index="11" unique_id=1781023108]
-position = Vector2(1156, 609.5)
-
-[node name="Label" parent="." index="13" unique_id=1522990720]
-text = "Level 14: Rock bottom"
-
 [node name="Go up" type="Label" parent="." index="14" unique_id=987718085]
 offset_left = 163.0
 offset_top = -1581.0
@@ -116,6 +98,24 @@ offset_bottom = -6181.0
 rotation = 1.5707964
 text = "===>"
 label_settings = SubResource("LabelSettings_jihs6")
+
+[node name="Line2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="0" unique_id=195301854]
+points = PackedVector2Array(-472, 0, -455.10938, 0, -445.89526, 0, -434.82227, 0, -421.95923, 0, -407.375, 0, -391.13843, 0, -373.31836, 0, -353.98364, 0, -343.76984, 0, -333.20313, 0, -322.2922, 0, -311.04565, 0, -299.47208, 0, -287.58008, 0, -275.37827, 0, -262.87524, 0, -250.07962, 0, -237, 0, -223.64499, 0, -210.0232, 0, -196.14322, 0, -182.01367, 0, -167.64316, 0, -153.04028, 0, -138.21365, 0, -123.171875, 0, -107.92355, 0, -92.477295, 0, -76.841705, 0, -61.02539, 0, -45.036957, 0, -28.88501, 0, -12.5781555, 0, 3.875, 0, 20.46585, 0, 37.18579, 0, 54.026215, 0, 70.978516, 0, 88.03409, 0, 105.184326, 0, 122.42062, 0, 139.73438, 0, 157.11697, 0, 174.55981, 0, 192.05429, 0, 209.5918, 0, 227.16373, 0, 244.76147, 0, 262.37643, 0, 280, 0, 297.62357, 0, 315.23853, 0, 332.83627, 0, 350.4082, 0, 367.9457, 0, 385.4402, 0, 402.88303, 0, 420.26563, 0, 437.57938, 0, 454.81567, 0, 471.9659, 0, 489.02148, 0, 505.9738, 0, 522.8142, 0, 539.5342, 0, 556.125, 0, 572.5781, 0, 588.885, 0, 605.037, 0, 621.0254, 0, 636.8417, 0, 652.4773, 0, 667.9236, 0, 683.1719, 0, 698.2136, 0, 713.0403, 0, 727.6432, 0, 742.0137, 0, 756.1432, 0, 770.0232, 0, 783.645, 0, 797, 0, 810.0796, 0, 822.87524, 0, 835.3783, 0, 847.5801, 0, 859.47205, 0, 871.04565, 0, 882.29224, 0, 893.2031, 0, 903.7698, 0, 913.98364, 0, 933.31836, 0, 951.1384, 0, 967.375, 0, 981.9592, 0, 994.82227, 0, 1005.89526, 0, 1015.1094, 0, 1032, 0)
+
+[node name="Path2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="1" unique_id=1390431080]
+curve = SubResource("Curve2D_8jhno")
+
+[node name="Polygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="2" unique_id=1432980141]
+polygon = PackedVector2Array(-472, -7.5, 1032, -7.5, 1032, 992.5, -472, 992.5)
+
+[node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
+polygon = PackedVector2Array(-472, -7.5, 1032, -7.5, 1032, 992.5, -472, 992.5)
+
+[node name="Carrot" parent="." index="18" unique_id=1781023108]
+position = Vector2(1156, 609.5)
+
+[node name="Name" parent="." index="20" unique_id=1522990720]
+text = "Level 14: Rock bottom"
 
 [node name="KeyboardShift" type="Sprite2D" parent="Hints" parent_id_path=PackedInt32Array(1615667171) index="0" unique_id=1070915697]
 position = Vector2(1080, -1500)

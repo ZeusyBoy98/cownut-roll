@@ -11,9 +11,10 @@ var unlocked = 1
 var current = 0
 
 func _ready() -> void:
+	
 	var file = ConfigFile.new()
 	if file.load(SAVE) == OK:
-		unlocked = file.get_value("progress", "unlocked", 1)
+		unlocked = min(file.get_value("progress", "unlocked", 1), total)
 
 func save():
 	var file = ConfigFile.new()
@@ -22,7 +23,7 @@ func save():
 
 func next():
 	current += 1
-	unlocked = max(unlocked, current + 1)
+	unlocked = min(max(unlocked, current + 1), total)
 	save()
 	if current < total:
 		loadLevel(current + 1)

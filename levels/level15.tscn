@@ -48,10 +48,10 @@ polygon = PackedVector2Array(-472, -7.5, 1015.1094, -7.5, 1027.2651, -5.8164086,
 [node name="CollisionPolygon2D" parent="Terrain" parent_id_path=PackedInt32Array(906510472) index="3" unique_id=730350854]
 polygon = PackedVector2Array(-472, -7.5, 1015.1094, -7.5, 1027.2651, -5.8164086, 1024.5, -13.75, 1024.5, -306.25, 1026.247, -324.81168, 1043.5, -327.5, 2044.5, -327.5, 2049.5615, -323.8464, 2048.5, -339.25, 2048.5, -748.75, 2049.5615, -771.84644, 2067.5, -775.5, 3068.5, -775.5, 3076.025, -774.36, 3072.5, -775.1875, 3072.5, -1400.8125, 3074.193, -1412.7466, 3085.875, -1415.5, 5120.9063, -1415.5, 5120.5, -2420.5, 5122.697, -2437.3032, 5139.5, -2439.5, 6152, -2439.5, 6152, 994.1836, -472, 994.1836)
 
-[node name="Carrot" parent="." index="11" unique_id=1781023108]
+[node name="Carrot" parent="." index="16" unique_id=1781023108]
 position = Vector2(6280, -2566.5)
 
-[node name="Label" parent="." index="13" unique_id=1522990720]
+[node name="Name" parent="." index="18" unique_id=1522990720]
 text = "Level 15: Grow up to go up"
 
 [editable path="Terrain"]
