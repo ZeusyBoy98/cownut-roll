@@ -1,13 +1,36 @@
 [gd_scene format=3 uid="uid://0wfd1gfkm53b"]
 
 [ext_resource type="Script" uid="uid://r36j3nqtftcd" path="res://scripts/menu.gd" id="1_o5qli"]
+[ext_resource type="Texture2D" uid="uid://h8rr3jr2riaw" path="res://assets/background.png" id="1_sugp2"]
 [ext_resource type="PackedScene" uid="uid://dsfn1tjnl2eua" path="res://scenes/select_button.tscn" id="2_0wfyh"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o5qli"]
-bg_color = Color(0.52964777, 0.5396463, 1, 1)
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0wfyh"]
+texture = ExtResource("1_sugp2")
+modulate_color = Color(0.5764706, 0.43137255, 1, 0.5647059)
 
 [sub_resource type="LabelSettings" id="LabelSettings_sgp6g"]
 font_size = 64
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sugp2"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.5921569)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tbgi4"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.7764706)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tefeu"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.68235296)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0wfyh"]
 bg_color = Color(0.039215688, 0, 0.08627451, 0.96862745)
@@ -34,7 +57,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_o5qli")
+theme_override_styles/panel = SubResource("StyleBoxTexture_0wfyh")
 script = ExtResource("1_o5qli")
 buttonScene = ExtResource("2_0wfyh")
 
@@ -61,16 +84,25 @@ horizontal_alignment = 1
 [node name="Play" type="Button" parent="MarginContainer/VBoxContainer" unique_id=342220915]
 layout_mode = 2
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tbgi4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tefeu")
 text = "Play"
 
 [node name="Select" type="Button" parent="MarginContainer/VBoxContainer" unique_id=143869309]
 layout_mode = 2
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tbgi4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tefeu")
 text = "Select"
 
 [node name="Quit" type="Button" parent="MarginContainer/VBoxContainer" unique_id=974735331]
 layout_mode = 2
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_tbgi4")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tefeu")
 text = "Quit"
 
 [node name="Select" type="Panel" parent="." unique_id=2069635521]

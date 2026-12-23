@@ -6,6 +6,8 @@ extends Panel
 @export var buttonScene: PackedScene
 
 func _ready() -> void:
+	if OS.has_feature("web"):
+		$MarginContainer/VBoxContainer/Quit.hide()
 	for level in range(1, Global.total + 1):
 		var button = buttonScene.instantiate()
 		button.levelNumber = level

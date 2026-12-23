@@ -28,6 +28,41 @@ font_size = 48
 [sub_resource type="LabelSettings" id="LabelSettings_ppgk2"]
 font_size = 64
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sugp2"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.5921569)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jyhfs"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.7764706)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tbgi4"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.68235296)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tefeu"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.68235296)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_o6xl0"]
+bg_color = Color(0.10980392, 0.10980392, 0.10980392, 0.68235296)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
 [node name="root" type="Node2D" unique_id=1554296210]
 script = ExtResource("1_w8frs")
 
@@ -146,16 +181,25 @@ horizontal_alignment = 1
 [node name="Resume" type="Button" parent="CanvasLayer/Pause/MarginContainer/VBoxContainer" unique_id=676727782]
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jyhfs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tbgi4")
 text = "Resume"
 
 [node name="Restart" type="Button" parent="CanvasLayer/Pause/MarginContainer/VBoxContainer" unique_id=613766635]
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jyhfs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_tefeu")
 text = "Restart"
 
 [node name="Menu" type="Button" parent="CanvasLayer/Pause/MarginContainer/VBoxContainer" unique_id=1065926540]
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_sugp2")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jyhfs")
+theme_override_styles/hover = SubResource("StyleBoxFlat_o6xl0")
 text = "Main Menu"
 
 [connection signal="pressed" from="CanvasLayer/Pause/MarginContainer/VBoxContainer/Resume" to="." method="_on_resume_pressed"]

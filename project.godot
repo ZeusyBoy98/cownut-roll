@@ -13,7 +13,7 @@ config_version=5
 config/name="Cownut: Roll"
 run/main_scene="uid://0wfd1gfkm53b"
 config/features=PackedStringArray("4.8", "GL Compatibility")
-config/icon="res://icon.svg"
+config/icon="uid://hpxgkgharnml"
 
 [autoload]
 
@@ -40,6 +40,7 @@ nut=""
 [gui]
 
 common/auto_focus_strategy=1
+theme/custom_font="uid://3kokvb7plehc"
 
 [input]
 

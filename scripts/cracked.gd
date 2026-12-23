@@ -9,6 +9,7 @@ func _integrate_forces(state: PhysicsDirectBodyState2D) -> void:
 		for i in state.get_contact_count():
 			var collider = state.get_contact_collider_object(i)
 			if collider and collider.is_in_group("nut") and state.get_contact_impulse(i).length() > force:
+				broken = true
 				_break()
 				break
 
